@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Read Smart Paisa Guide's latest personal finance, investing, mutual fund, tax and money management articles.">
+
+    <title>Blog | Smart Paisa Guide</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+
+
+    <style>
+
+        /* =====================================================
+           BLOG HERO
+        ===================================================== */
+
+        .blog-hero {
+            padding: 85px 0 75px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #EFF6FF 0%,
+                    #FFFFFF 55%,
+                    #ECFDF5 100%
+                );
+
+            text-align: center;
+        }
+
+        .blog-hero h1 {
+            margin-bottom: 18px;
+
+            font-size:
+                clamp(40px, 5vw, 58px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .blog-hero h1 span {
+            color: var(--primary);
+        }
+
+        .blog-hero p {
+            max-width: 680px;
+
+            margin: 0 auto;
+
+            color: var(--muted);
+
+            font-size: 17px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           BLOG CONTENT
+        ===================================================== */
+
+        .blog-content {
+            background: var(--background);
+        }
+
+
+        /* =====================================================
+           CATEGORY FILTERS
+        ===================================================== */
+
+        .blog-filters {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            margin-bottom: 40px;
+
+            overflow-x: auto;
+
+            padding-bottom: 5px;
+        }
+
+        .blog-filter {
+            flex-shrink: 0;
+
+            padding: 9px 16px;
+
+            border:
+                1px solid
+                var(--border);
+
+            border-radius: 100px;
+
+            background: white;
+
+            color: var(--text);
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition:
+                background var(--transition),
+                color var(--transition),
+                border-color var(--transition);
+        }
+
+        .blog-filter:hover,
+        .blog-filter.active {
+            border-color: var(--primary);
+
+            background: var(--primary);
+
+            color: white;
+        }
+
+
+        /* =====================================================
+           FEATURED ARTICLE
+        ===================================================== */
+
+        .featured-blog {
+            display: grid;
+
+            grid-template-columns:
+                1.1fr .9fr;
+
+            min-height: 360px;
+
+            margin-bottom: 55px;
+
+            overflow: hidden;
+
+            border-radius: 24px;
+
+            background: var(--dark);
+
+            color: white;
+
+            box-shadow: var(--shadow-md);
+        }
+
+        .featured-blog-image {
+            min-height: 360px;
+
+            display: flex;
+
+            align-items: end;
+
+            padding: 28px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #172554,
+                    #2563EB 60%,
+                    #10B981
+                );
+        }
+
+        .featured-blog-image span {
+            padding: 7px 12px;
+
+            border-radius: 100px;
+
+            background:
+                rgba(255,255,255,.15);
+
+            backdrop-filter: blur(8px);
+
+            font-size: 10px;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+        }
+
+        .featured-blog-content {
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            padding: 45px;
+        }
+
+        .featured-blog-content .article-category {
+            color: #60A5FA;
+
+            font-size: 10px;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+        }
+
+        .featured-blog-content h2 {
+            margin:
+                10px 0
+                15px;
+
+            font-size:
+                clamp(26px, 3vw, 38px);
+
+            line-height: 1.15;
+
+            letter-spacing: -1px;
+        }
+
+        .featured-blog-content p {
+            margin-bottom: 24px;
+
+            color:
+                rgba(255,255,255,.65);
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+        .featured-blog-content .primary-button {
+            align-self: flex-start;
+
+            text-decoration: none;
+        }
+
+
+        /* =====================================================
+           BLOG GRID
+        ===================================================== */
+
+        .blog-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 22px;
+        }
+
+
+        /* =====================================================
+           BLOG CARD
+        ===================================================== */
+
+        .blog-post {
+            overflow: hidden;
+
+            border:
+                1px solid
+                var(--border);
+
+            border-radius: 16px;
+
+            background: white;
+
+            transition:
+                transform var(--transition),
+                box-shadow var(--transition);
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+
+            box-shadow: var(--shadow-md);
+        }
+
+
+        .blog-post-image {
+            height: 190px;
+
+            display: flex;
+
+            align-items: end;
+
+            padding: 20px;
+
+            color: white;
+
+            font-size: 10px;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+        }
+
+
+        /* Article image backgrounds */
+
+        .stock-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #1E3A8A,
+                    #3B82F6
+                );
+        }
+
+        .mutual-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #065F46,
+                    #10B981
+                );
+        }
+
+        .tax-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #7C2D12,
+                    #F97316
+                );
+        }
+
+        .saving-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #713F12,
+                    #EAB308
+                );
+        }
+
+        .loan-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #4C1D95,
+                    #8B5CF6
+                );
+        }
+
+        .insurance-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #164E63,
+                    #06B6D4
+                );
+        }
+
+
+        /* =====================================================
+           BLOG CARD CONTENT
+        ===================================================== */
+
+        .blog-post-content {
+            padding: 23px;
+        }
+
+        .blog-post-content .article-category {
+            color: var(--primary);
+
+            font-size: 10px;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+        }
+
+        .blog-post-content h3 {
+            margin:
+                9px 0
+                10px;
+
+            font-size: 18px;
+
+            line-height: 1.35;
+        }
+
+        .blog-post-content p {
+            color: var(--muted);
+
+            font-size: 13px;
+
+            line-height: 1.65;
+        }
+
+
+        /* =====================================================
+           BLOG META
+        ===================================================== */
+
+        .blog-post-meta {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            margin-top: 20px;
+
+            padding-top: 15px;
+
+            border-top:
+                1px solid
+                var(--border);
+
+            color: var(--muted);
+
+            font-size: 10px;
+        }
+
+
+        /* CLICKABLE READ LINK */
+
+        .blog-post-meta a {
+            color: var(--primary);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            text-decoration: none;
+
+            cursor: pointer;
+
+            transition:
+                color var(--transition);
+        }
+
+        .blog-post-meta a:hover {
+            color: var(--secondary);
+
+            text-decoration: underline;
+        }
+
+
+        /* =====================================================
+           LOAD MORE
+        ===================================================== */
+
+        .load-more {
+            margin-top: 45px;
+
+            text-align: center;
+        }
+
+        .outline-button {
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 12px 22px;
+
+            border:
+                1px solid
+                var(--primary);
+
+            border-radius: 10px;
+
+            background: white;
+
+            color: var(--primary);
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition:
+                background var(--transition),
+                color var(--transition);
+        }
+
+        .outline-button:hover {
+            background: var(--primary);
+
+            color: white;
+        }
+
+
+        /* =====================================================
+           BLOG CTA
+        ===================================================== */
+
+        .blog-cta {
+            padding: 75px 0;
+
+            background: white;
+        }
+
+        .blog-cta-box {
+            padding: 55px 30px;
+
+            border-radius: 24px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #EFF6FF,
+                    #ECFDF5
+                );
+
+            text-align: center;
+        }
+
+        .blog-cta-box h2 {
+            margin-bottom: 12px;
+
+            font-size:
+                clamp(28px, 4vw, 40px);
+
+            line-height: 1.15;
+        }
+
+        .blog-cta-box p {
+            max-width: 600px;
+
+            margin:
+                0 auto
+                25px;
+
+            color: var(--muted);
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .featured-blog {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-blog-image {
+                min-height: 280px;
+            }
+
+            .blog-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .blog-hero {
+                padding:
+                    65px 0;
+            }
+
+            .featured-blog-content {
+                padding: 30px 23px;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-post-image {
+                height: 200px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+
+            <!-- LOGO -->
+
+            <a href="../index.html"
+               class="brand">
+
+                <span class="brand-icon">
+                    ₹
+                </span>
+
+                <span class="brand-text">
+
+                    <strong>
+                        Smart Paisa
+                    </strong>
+
+                    <small>
+                        Guide
+                    </small>
+
+                </span>
+
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+
+            <nav class="desktop-nav">
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="learn.html">
+                    Learn
+                </a>
+
+                <a href="calculators.html">
+                    Calculators
+                </a>
+
+                <a href="blog.html"
+                   class="active">
+                    Blog
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- HEADER CTA -->
+
+            <a href="learn.html"
+               class="header-button">
+
+                Start Learning
+
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button class="mobile-menu-button"
+                    aria-label="Open navigation menu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE NAVIGATION -->
+
+        <div class="mobile-nav">
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="learn.html">
+                Learn
+            </a>
+
+            <a href="calculators.html">
+                Calculators
+            </a>
+
+            <a href="blog.html">
+                Blog
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             BLOG HERO
+        ================================================= -->
+
+        <section class="blog-hero">
+
+            <div class="container">
+
+                <span class="section-label">
+                    SMART PAISA GUIDE BLOG
+                </span>
+
+                <h1>
+
+                    Learn more.
+                    <span>Do better.</span>
+
+                </h1>
+
+                <p>
+
+                    Practical guides on investing, personal
+                    finance, taxes, mutual funds and money
+                    management — explained simply.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             BLOG CONTENT
+        ================================================= -->
+
+        <section class="blog-content section">
+
+            <div class="container">
+
+
+                <!-- CATEGORY FILTERS -->
+
+                <div class="blog-filters">
+
+                    <button class="blog-filter active"
+                            data-category="all">
+
+                        All
+
+                    </button>
+
+                    <button class="blog-filter"
+                            data-category="investing">
+
+                        Investing
+
+                    </button>
+
+                    <button class="blog-filter"
+                            data-category="mutual-funds">
+
+                        Mutual Funds
+
+                    </button>
+
+                    <button class="blog-filter"
+                            data-category="personal-finance">
+
+                        Personal Finance
+
+                    </button>
+
+                    <button class="blog-filter"
+                            data-category="tax">
+
+                        Income Tax
+
+                    </button>
+
+                    <button class="blog-filter"
+                            data-category="loans">
+
+                        Loans
+
+                    </button>
+
+                    <button class="blog-filter"
+                            data-category="insurance">
+
+                        Insurance
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     FEATURED ARTICLE
+                ================================================= -->
+
+                <article class="featured-blog">
+
+
+                    <div class="featured-blog-image">
+
+                        <span>
+                            FEATURED GUIDE
+                        </span>
+
+                    </div>
+
+
+                    <div class="featured-blog-content">
+
+                        <span class="article-category">
+                            INVESTING
+                        </span>
+
+                        <h2>
+
+                            How to Start Investing
+                            in the Stock Market
+
+                        </h2>
+
+                        <p>
+
+                            Investing doesn't have to be
+                            intimidating. Learn the basics of
+                            stocks, risk, diversification and
+                            long-term investing before putting
+                            your money into the market.
+
+                        </p>
+
+
+                        <!-- FEATURED ARTICLE LINK -->
+
+                        <a href="articles/stock-market-beginners-guide.html"
+                           class="primary-button">
+
+                            Read the Guide →
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================================
+                     LATEST ARTICLES HEADING
+                ================================================= -->
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            LATEST ARTICLES
+                        </span>
+
+                        <h2>
+                            Fresh financial insights.
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     BLOG GRID
+                ================================================= -->
+
+                <div class="blog-grid">
+
+
+                    <!-- =================================================
+                         ARTICLE 1
+                    ================================================= -->
+
+                    <article class="blog-post"
+                             data-category="investing">
+
+                        <div class="blog-post-image stock-image">
+
+                            STOCK MARKET
+
+                        </div>
+
+
+                        <div class="blog-post-content">
+
+                            <span class="article-category">
+                                INVESTING
+                            </span>
+
+                            <h3>
+
+                                What Is the Stock Market?
+                                A Beginner's Guide
+
+                            </h3>
+
+                            <p>
+
+                                Learn what stocks are,
+                                how the market works and
+                                what beginners should know.
+
+                            </p>
+
+
+                            <div class="blog-post-meta">
+
+                                <span>
+                                    7 min read
+                                </span>
+
+                                <a href="articles/stock-market-beginners-guide.html">
+
+                                    Read →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- =================================================
+                         ARTICLE 2
+                    ================================================= -->
+
+                    <article class="blog-post"
+                             data-category="mutual-funds">
+
+                        <div class="blog-post-image mutual-image">
+
+                            MUTUAL FUNDS
+
+                        </div>
+
+
+                        <div class="blog-post-content">
+
+                            <span class="article-category">
+                                MUTUAL FUNDS
+                            </span>
+
+                            <h3>
+
+                                SIP vs Lump Sum:
+                                What's the Difference?
+
+                            </h3>
+
+                            <p>
+
+                                Understand two common ways
+                                investors put money into
+                                mutual funds.
+
+                            </p>
+
+
+                            <div class="blog-post-meta">
+
+                                <span>
+                                    6 min read
+                                </span>
+
+                                <a href="articles/sip-vs-lumpsum.html">
+
+                                    Read →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- =================================================
+                         ARTICLE 3
+                    ================================================= -->
+
+                    <article class="blog-post"
+                             data-category="tax">
+
+                        <div class="blog-post-image tax-image">
+
+                            INCOME TAX
+
+                        </div>
+
+
+                        <div class="blog-post-content">
+
+                            <span class="article-category">
+                                INCOME TAX
+                            </span>
+
+                            <h3>
+
+                                Understanding Income Tax
+                                in Simple Terms
+
+                            </h3>
+
+                            <p>
+
+                                A beginner-friendly introduction
+                                to taxable income, deductions
+                                and tax slabs.
+
+                            </p>
+
+
+                            <div class="blog-post-meta">
+
+                                <span>
+                                    8 min read
+                                </span>
+
+                                <a href="articles/income-tax-beginners-guide.html">
+
+                                    Read →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- =================================================
+                         ARTICLE 4
+                    ================================================= -->
+
+                    <article class="blog-post"
+                             data-category="personal-finance">
+
+                        <div class="blog-post-image saving-image">
+
+                            SAVING
+
+                        </div>
+
+
+                        <div class="blog-post-content">
+
+                            <span class="article-category">
+                                PERSONAL FINANCE
+                            </span>
+
+                            <h3>
+
+                                How Much Should You
+                                Save Every Month?
+
+                            </h3>
+
+                            <p>
+
+                                Learn how to create a realistic
+                                savings plan based on your
+                                income and expenses.
+
+                            </p>
+
+
+                            <div class="blog-post-meta">
+
+                                <span>
+                                    5 min read
+                                </span>
+
+                                <a href="articles/monthly-saving-guide.html">
+
+                                    Read →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- =================================================
+                         ARTICLE 5
+                    ================================================= -->
+
+                    <article class="blog-post"
+                             data-category="loans">
+
+                        <div class="blog-post-image loan-image">
+
+                            LOANS
+
+                        </div>
+
+
+                        <div class="blog-post-content">
+
+                            <span class="article-category">
+                                LOANS
+                            </span>
+
+                            <h3>
+
+                                What Is an EMI and
+                                How Is It Calculated?
+
+                            </h3>
+
+                            <p>
+
+                                Understand loan EMIs,
+                                principal, interest and
+                                repayment schedules.
+
+                            </p>
+
+
+                            <div class="blog-post-meta">
+
+                                <span>
+                                    6 min read
+                                </span>
+
+                                <a href="articles/emi-explained.html">
+
+                                    Read →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- =================================================
+                         ARTICLE 6
+                    ================================================= -->
+
+                    <article class="blog-post"
+                             data-category="insurance">
+
+                        <div class="blog-post-image insurance-image">
+
+                            INSURANCE
+
+                        </div>
+
+
+                        <div class="blog-post-content">
+
+                            <span class="article-category">
+                                INSURANCE
+                            </span>
+
+                            <h3>
+
+                                Why Do You Need
+                                Health Insurance?
+
+                            </h3>
+
+                            <p>
+
+                                Understand the role of health
+                                insurance and what to consider
+                                before choosing a policy.
+
+                            </p>
+
+
+                            <div class="blog-post-meta">
+
+                                <span>
+                                    7 min read
+                                </span>
+
+                                <a href="articles/health-insurance-guide.html">
+
+                                    Read →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                     LOAD MORE
+                ================================================= -->
+
+                <div class="load-more">
+
+                    <button class="outline-button"
+                            id="loadMoreButton">
+
+                        Load More Articles
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CTA
+        ================================================= -->
+
+        <section class="blog-cta">
+
+            <div class="container">
+
+                <div class="blog-cta-box">
+
+                    <span class="section-label">
+                        SMART MONEY
+                    </span>
+
+                    <h2>
+
+                        Want practical financial
+                        knowledge?
+
+                    </h2>
+
+                    <p>
+
+                        Explore our learning resources and
+                        build a stronger understanding of
+                        your money.
+
+                    </p>
+
+                    <a href="learn.html"
+                       class="primary-button">
+
+                        Explore Learn →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+
+            <div class="footer-main">
+
+
+                <!-- FOOTER BRAND -->
+
+                <div class="footer-brand">
+
+                    <a href="../index.html"
+                       class="brand">
+
+                        <span class="brand-icon">
+                            ₹
+                        </span>
+
+                        <span class="brand-text">
+
+                            <strong>
+                                Smart Paisa
+                            </strong>
+
+                            <small>
+                                Guide
+                            </small>
+
+                        </span>
+
+                    </a>
+
+
+                    <p>
+
+                        Learn Smart. Invest Better.
+                        Grow Wealth.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- LEARN -->
+
+                <div class="footer-column">
+
+                    <h4>
+                        Learn
+                    </h4>
+
+                    <a href="learn.html">
+                        Stock Market
+                    </a>
+
+                    <a href="learn.html">
+                        Mutual Funds
+                    </a>
+
+                    <a href="learn.html">
+                        Personal Finance
+                    </a>
+
+                    <a href="learn.html">
+                        Income Tax
+                    </a>
+
+                </div>
+
+
+
+                <!-- TOOLS -->
+
+                <div class="footer-column">
+
+                    <h4>
+                        Tools
+                    </h4>
+
+                    <a href="calculators.html">
+                        SIP Calculator
+                    </a>
+
+                    <a href="calculators.html">
+                        EMI Calculator
+                    </a>
+
+                    <a href="calculators.html">
+                        FD Calculator
+                    </a>
+
+                    <a href="calculators.html">
+                        Tax Calculator
+                    </a>
+
+                </div>
+
+
+
+                <!-- COMPANY -->
+
+                <div class="footer-column">
+
+                    <h4>
+                        Company
+                    </h4>
+
+                    <a href="about.html">
+                        About Us
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="privacy-policy.html">
+                        Privacy Policy
+                    </a>
+
+                    <a href="disclaimer.html">
+                        Disclaimer
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="footer-bottom">
+
+                <span>
+
+                    © 2026 Smart Paisa Guide.
+                    All rights reserved.
+
+                </span>
+
+                <span>
+
+                    Made for smarter financial decisions.
+
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script src="../assets/js/main.js"></script>
+
+
+    <script>
+
+        /* =====================================================
+           BLOG CATEGORY FILTER
+        ===================================================== */
+
+        const filters =
+            document.querySelectorAll(".blog-filter");
+
+        const articles =
+            document.querySelectorAll(".blog-post");
+
+
+        filters.forEach(filter => {
+
+            filter.addEventListener(
+                "click",
+                function () {
+
+
+                    /* Remove active */
+
+                    filters.forEach(item => {
+
+                        item.classList.remove("active");
+
+                    });
+
+
+                    /* Add active */
+
+                    this.classList.add("active");
+
+
+                    const category =
+                        this.dataset.category;
+
+
+                    /* Show / hide articles */
+
+                    articles.forEach(article => {
+
+
+                        if (
+                            category === "all" ||
+                            article.dataset.category === category
+                        ) {
+
+                            article.style.display = "";
+
+                        } else {
+
+                            article.style.display = "none";
+
+                        }
+
+                    });
+
+                }
+            );
+
+        });
+
+
+
+        /* =====================================================
+           LOAD MORE BUTTON
+        ===================================================== */
+
+        const loadMoreButton =
+            document.getElementById(
+                "loadMoreButton"
+            );
+
+
+        if (loadMoreButton) {
+
+            loadMoreButton.addEventListener(
+                "click",
+                function () {
+
+                    this.textContent =
+                        "More articles coming soon";
+
+                    this.disabled = true;
+
+                    this.style.opacity = "0.7";
+
+                }
+            );
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
