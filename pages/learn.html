@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn personal finance, investing, stock market, mutual funds, SIPs, taxes and money management with Smart Paisa Guide.">
+    <meta name="keywords" content="learn finance, stock market for beginners, mutual funds, SIP, personal finance, income tax India, investing basics">
+    <meta name="author" content="Smart Paisa Guide">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://smartpaisaguide.in/pages/learn.html">
+
+    <title>Learn Finance & Investing | Smart Paisa Guide</title>
+
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+
+    <style>
+        .learn-hero {
+            padding: 80px 0 75px;
+            background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 55%, #ECFDF5 100%);
+        }
+
+        .learn-hero-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .learn-label,
+        .section-label {
+            display: inline-block;
+            color: var(--primary);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+
+        .learn-hero h1 {
+            margin: 0 0 20px;
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.05;
+            letter-spacing: -2.5px;
+        }
+
+        .learn-hero h1 span {
+            color: var(--primary);
+        }
+
+        .learn-hero p {
+            max-width: 720px;
+            margin: 0 auto 30px;
+            color: var(--muted);
+            font-size: 18px;
+            line-height: 1.75;
+        }
+
+        .learn-actions {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .learn-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: .2s ease;
+        }
+
+        .learn-btn.primary {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .learn-btn.secondary {
+            background: #fff;
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .learn-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .learn-topics {
+            padding: 75px 0 90px;
+            background: #fff;
+        }
+
+        .learn-section-heading {
+            max-width: 700px;
+            margin-bottom: 35px;
+        }
+
+        .learn-section-heading h2 {
+            margin: 0 0 12px;
+            font-size: 34px;
+            line-height: 1.2;
+        }
+
+        .learn-section-heading p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .topic-card {
+            position: relative;
+            padding: 28px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            background: #fff;
+            box-shadow: 0 8px 30px rgba(15, 23, 42, .04);
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 35px rgba(15, 23, 42, .08);
+        }
+
+        .topic-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            border-radius: 13px;
+            background: #EFF6FF;
+            color: var(--primary);
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        .topic-card h3 {
+            margin: 0 0 10px;
+            font-size: 21px;
+        }
+
+        .topic-card p {
+            margin: 0 0 20px;
+            color: var(--muted);
+            line-height: 1.65;
+            font-size: 14px;
+        }
+
+        .topic-card a {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 750;
+            text-decoration: none;
+        }
+
+        .topic-card a:hover {
+            text-decoration: underline;
+        }
+
+        .beginner-section {
+            padding: 80px 0;
+            background: #F8FAFC;
+        }
+
+        .beginner-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .path-card {
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            background: #fff;
+        }
+
+        .path-card h3 {
+            margin: 0 0 12px;
+            font-size: 23px;
+        }
+
+        .path-card p {
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .path-list {
+            margin: 22px 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .path-list li {
+            display: flex;
+            gap: 12px;
+            padding: 13px 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .path-list li:last-child {
+            border-bottom: 0;
+        }
+
+        .path-number {
+            flex: 0 0 28px;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #EFF6FF;
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .learn-disclaimer {
+            padding: 45px 0;
+            background: #fff;
+        }
+
+        .learn-disclaimer-box {
+            padding: 22px 25px;
+            border-radius: 14px;
+            background: #F8FAFC;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 900px) {
+            .topic-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .beginner-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .learn-hero {
+                padding: 60px 0 55px;
+            }
+
+            .topic-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .learn-hero h1 {
+                letter-spacing: -1.5px;
+            }
+
+            .learn-hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Learn Finance & Investing",
+      "url": "https://smartpaisaguide.in/pages/learn.html",
+      "description": "Educational resources covering investing, stock markets, mutual funds, personal finance and taxes.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Smart Paisa Guide",
+        "url": "https://smartpaisaguide.in/"
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container header-container">
+
+        <a href="../index.html" class="brand">
+            <img src="../assets/icons/smart-paisa-icon.png"
+                 alt="Smart Paisa Guide"
+                 class="brand-icon">
+            <span class="brand-text">
+                <strong>Smart Paisa</strong>
+                <small>Guide</small>
+            </span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="../index.html">Home</a>
+            <a href="learn.html" class="active">Learn</a>
+            <a href="calculators.html">Calculators</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="learn.html" class="header-button">Start Learning</a>
+
+        <button class="mobile-menu-button"
+                aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <div class="mobile-nav">
+        <a href="../index.html">Home</a>
+        <a href="learn.html">Learn</a>
+        <a href="calculators.html">Calculators</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="learn-hero">
+        <div class="container learn-hero-inner">
+            <span class="learn-label">LEARN MONEY. BUILD CONFIDENCE.</span>
+
+            <h1>
+                Understand Money.<br>
+                <span>Make Better Decisions.</span>
+            </h1>
+
+            <p>
+                Learn personal finance and investing in simple language.
+                Start with the basics, understand the risks and build
+                your financial knowledge step by step.
+            </p>
+
+            <div class="learn-actions">
+                <a href="#topics" class="learn-btn primary">
+                    Explore Topics →
+                </a>
+
+                <a href="calculators.html" class="learn-btn secondary">
+                    Try Calculators
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="learn-topics" id="topics">
+        <div class="container">
+
+            <div class="learn-section-heading">
+                <span class="section-label">LEARNING CENTER</span>
+                <h2>Choose what you want to learn</h2>
+                <p>
+                    Whether you are completely new to investing or want
+                    to improve your money management, start with the topic
+                    that matches your current goal.
+                </p>
+            </div>
+
+            <div class="topic-grid">
+
+                <article class="topic-card">
+                    <div class="topic-icon">₹</div>
+                    <h3>Personal Finance</h3>
+                    <p>
+                        Learn budgeting, saving, emergency funds,
+                        financial goals and everyday money management.
+                    </p>
+                    <a href="blog.html">Explore Personal Finance →</a>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon">↗</div>
+                    <h3>Stock Market</h3>
+                    <p>
+                        Understand stocks, NSE, BSE, demat accounts,
+                        brokers, returns, risks and investing basics.
+                    </p>
+                    <a href="articles/stock-market-beginners-guide.html">
+                        Start Stock Market Basics →
+                    </a>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon">◈</div>
+                    <h3>Mutual Funds</h3>
+                    <p>
+                        Learn how mutual funds work, what SIP means,
+                        fund categories, risk and long-term investing.
+                    </p>
+                    <a href="blog.html">Learn Mutual Funds →</a>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon">S</div>
+                    <h3>SIP & Wealth Building</h3>
+                    <p>
+                        Understand systematic investing, compounding,
+                        investment horizons and long-term wealth creation.
+                    </p>
+                    <a href="calculators.html">Try SIP Calculator →</a>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon">%</div>
+                    <h3>Income Tax</h3>
+                    <p>
+                        Learn tax basics, taxable income, deductions,
+                        tax regimes and important tax concepts in India.
+                    </p>
+                    <a href="blog.html">Explore Tax Guides →</a>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon">✓</div>
+                    <h3>Smart Money Habits</h3>
+                    <p>
+                        Build better financial habits around saving,
+                        spending, debt, goals and responsible investing.
+                    </p>
+                    <a href="blog.html">Learn Money Habits →</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="beginner-section">
+        <div class="container">
+
+            <div class="learn-section-heading">
+                <span class="section-label">START HERE</span>
+                <h2>A simple learning path for beginners</h2>
+                <p>
+                    You do not need to learn everything at once. Follow
+                    these steps in order and build your understanding gradually.
+                </p>
+            </div>
+
+            <div class="beginner-grid">
+
+                <div class="path-card">
+                    <h3>For a new investor</h3>
+                    <p>
+                        Start here if words like stock, mutual fund, SIP,
+                        demat account or index are still new to you.
+                    </p>
+
+                    <ol class="path-list">
+                        <li>
+                            <span class="path-number">1</span>
+                            <span>Learn how the stock market works</span>
+                        </li>
+                        <li>
+                            <span class="path-number">2</span>
+                            <span>Understand stocks and market indexes</span>
+                        </li>
+                        <li>
+                            <span class="path-number">3</span>
+                            <span>Learn mutual funds and SIPs</span>
+                        </li>
+                        <li>
+                            <span class="path-number">4</span>
+                            <span>Understand risk and diversification</span>
+                        </li>
+                        <li>
+                            <span class="path-number">5</span>
+                            <span>Use calculators to understand potential outcomes</span>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="path-card">
+                    <h3>For better money management</h3>
+                    <p>
+                        Build a stronger financial foundation before
+                        increasing your investment decisions.
+                    </p>
+
+                    <ol class="path-list">
+                        <li>
+                            <span class="path-number">1</span>
+                            <span>Track income and monthly expenses</span>
+                        </li>
+                        <li>
+                            <span class="path-number">2</span>
+                            <span>Create an emergency fund</span>
+                        </li>
+                        <li>
+                            <span class="path-number">3</span>
+                            <span>Understand and manage high-cost debt</span>
+                        </li>
+                        <li>
+                            <span class="path-number">4</span>
+                            <span>Set short-term and long-term goals</span>
+                        </li>
+                        <li>
+                            <span class="path-number">5</span>
+                            <span>Choose investments based on your goals and risk</span>
+                        </li>
+                    </ol>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="learn-disclaimer">
+        <div class="container">
+            <div class="learn-disclaimer-box">
+                <strong>Educational disclaimer:</strong>
+                Smart Paisa Guide provides educational and informational
+                content only. The information on this website is not
+                investment, financial, tax or legal advice. Market
+                investments involve risk, including possible loss of capital.
+                Always consider your own circumstances and conduct appropriate
+                research before making financial decisions.
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="brand">
+                    <img src="../assets/icons/smart-paisa-icon.png"
+                         alt="Smart Paisa Guide"
+                         class="brand-icon">
+                    <span class="brand-text">
+                        <strong>Smart Paisa</strong>
+                        <small>Guide</small>
+                    </span>
+                </a>
+
+                <p>Learn Smart. Invest Better. Grow Wealth.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Learn</h4>
+                
+                <a href="../pages/articles/stock-market-beginners-guide.html">
+                    Stock Market
+                </a>
+
+                <a href="../pages/learn.html">
+                    Mutual Funds
+                </a>
+
+                <a href="../pages/learn.html">
+                    Personal Finance
+                </a>
+
+                <a href="../pages/learn.html">
+                    Income Tax
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Tools</h4>
+                <a href="../pages/calculators/sip-calculator.html">
+                SIP Calculator
+            </a>
+
+            <a href="../pages/calculators/emi-calculator.html">
+                EMI Calculator
+            </a>
+
+            <a href="../pages/calculators/fd-calculator.html">
+                FD Calculator
+            </a>
+
+            <a href="../pages/calculators/income-tax-calculator.html">
+                Tax Calculator
+            </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+               <a href="../pages/about.html">
+                About Us
+            </a>
+
+            <a href="../pages/contact.html">
+                Contact
+            </a>
+
+            <a href="../pages/privacy-policy.html">
+                Privacy Policy
+            </a>
+
+            <a href="../pages/disclaimer.html">
+                Disclaimer
+            </a>
+
+            <a href="../pages/terms-and-conditions.html">
+                Terms & Conditions
+            </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Smart Paisa Guide. All rights reserved.</span>
+            <span>Made for smarter financial decisions.</span>
+        </div>
+
+    </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>

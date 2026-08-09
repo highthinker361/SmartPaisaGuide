@@ -1,1084 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Learn about Smart Paisa Guide - a simple and practical personal finance website helping Indians make better money decisions.">
-
-    <title>About Us | Smart Paisa Guide</title>
-
-    <!-- Main Website CSS -->
-    <link rel="stylesheet" href="../assets/css/variables.css">
-    <link rel="stylesheet" href="../assets/css/reset.css">
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
-
-    <style>
-
-        /* =========================
-           ABOUT PAGE
-        ========================= */
-
-        .page-hero {
-            padding: 90px 0 80px;
-
-            background:
-                linear-gradient(
-                    135deg,
-                    #EFF6FF 0%,
-                    #FFFFFF 55%,
-                    #ECFDF5 100%
-                );
-
-            text-align: center;
-        }
-
-        .page-hero h1 {
-            margin-bottom: 18px;
-
-            font-size:
-                clamp(40px, 5vw, 58px);
-
-            line-height: 1.1;
-
-            letter-spacing: -2px;
-        }
-
-        .page-hero h1 span {
-            color: var(--primary);
-        }
-
-        .page-hero p {
-            max-width: 680px;
-
-            margin: 0 auto;
-
-            color: var(--muted);
-
-            font-size: 17px;
-
-            line-height: 1.8;
-        }
-
-        .about-intro {
-            background: white;
-        }
-
-        .about-grid {
-            display: grid;
-
-            grid-template-columns:
-                1fr 1fr;
-
-            gap: 70px;
-
-            align-items: center;
-        }
-
-        .about-content h2 {
-            margin-bottom: 20px;
-
-            font-size:
-                clamp(30px, 4vw, 42px);
-
-            line-height: 1.15;
-
-            letter-spacing: -1px;
-        }
-
-        .about-content h2 span {
-            color: var(--primary);
-        }
-
-        .about-content p {
-            margin-bottom: 16px;
-
-            color: var(--muted);
-
-            font-size: 15px;
-
-            line-height: 1.8;
-        }
-
-        .about-visual {
-            position: relative;
-
-            min-height: 380px;
-
-            display: flex;
-
-            align-items: center;
-            justify-content: center;
-        }
-
-        .about-card {
-            width: 330px;
-
-            padding: 35px;
-
-            border-radius: 24px;
-
-            background:
-                linear-gradient(
-                    145deg,
-                    #172554,
-                    #2563EB
-                );
-
-            color: white;
-
-            box-shadow:
-                0 25px 55px
-                rgba(37, 99, 235, .25);
-
-            transform: rotate(-3deg);
-        }
-
-        .about-card-icon {
-            width: 55px;
-            height: 55px;
-
-            display: grid;
-
-            place-items: center;
-
-            margin-bottom: 25px;
-
-            border-radius: 15px;
-
-            background:
-                rgba(255,255,255,.12);
-
-            font-size: 28px;
-        }
-
-        .about-card h3 {
-            margin-bottom: 12px;
-
-            font-size: 25px;
-        }
-
-        .about-card p {
-            color:
-                rgba(255,255,255,.7);
-
-            font-size: 13px;
-
-            line-height: 1.7;
-        }
-
-        .about-floating {
-            position: absolute;
-
-            padding: 15px 18px;
-
-            border:
-                1px solid
-                var(--border);
-
-            border-radius: 14px;
-
-            background: white;
-
-            box-shadow: var(--shadow-md);
-        }
-
-        .about-floating strong {
-            display: block;
-
-            font-size: 14px;
-        }
-
-        .about-floating small {
-            color: var(--muted);
-
-            font-size: 11px;
-        }
-
-        .floating-top {
-            top: 35px;
-            right: 15px;
-        }
-
-        .floating-bottom {
-            bottom: 35px;
-            left: 15px;
-        }
-
-        .mission-section {
-            background: var(--background);
-        }
-
-        .mission-grid {
-            display: grid;
-
-            grid-template-columns:
-                repeat(3, 1fr);
-
-            gap: 20px;
-        }
-
-        .mission-card {
-            padding: 30px;
-
-            border:
-                1px solid
-                var(--border);
-
-            border-radius: var(--radius-md);
-
-            background: white;
-
-            transition:
-                transform var(--transition),
-                box-shadow var(--transition);
-        }
-
-        .mission-card:hover {
-            transform: translateY(-5px);
-
-            box-shadow: var(--shadow-md);
-        }
-
-        .mission-icon {
-            width: 48px;
-            height: 48px;
-
-            display: grid;
-
-            place-items: center;
-
-            margin-bottom: 20px;
-
-            border-radius: 12px;
-
-            background:
-                #EFF6FF;
-
-            font-size: 23px;
-        }
-
-        .mission-card h3 {
-            margin-bottom: 10px;
-
-            font-size: 18px;
-        }
-
-        .mission-card p {
-            color: var(--muted);
-
-            font-size: 13px;
-
-            line-height: 1.7;
-        }
-
-        .values-section {
-            background: white;
-        }
-
-        .values-container {
-            max-width: 850px;
-
-            margin: auto;
-
-            text-align: center;
-        }
-
-        .values-container h2 {
-            margin-bottom: 18px;
-
-            font-size:
-                clamp(30px, 4vw, 42px);
-        }
-
-        .values-container > p {
-            margin-bottom: 40px;
-
-            color: var(--muted);
-
-            font-size: 15px;
-        }
-
-        .values-list {
-            display: grid;
-
-            grid-template-columns:
-                repeat(2, 1fr);
-
-            gap: 15px;
-
-            text-align: left;
-        }
-
-        .value-item {
-            display: flex;
-
-            gap: 15px;
-
-            padding: 20px;
-
-            border:
-                1px solid
-                var(--border);
-
-            border-radius: 14px;
-        }
-
-        .value-check {
-            width: 30px;
-            height: 30px;
-
-            flex-shrink: 0;
-
-            display: grid;
-
-            place-items: center;
-
-            border-radius: 50%;
-
-            background:
-                #ECFDF5;
-
-            color: var(--secondary);
-
-            font-weight: 800;
-        }
-
-        .value-item strong {
-            display: block;
-
-            margin-bottom: 3px;
-
-            font-size: 14px;
-        }
-
-        .value-item span {
-            color: var(--muted);
-
-            font-size: 12px;
-        }
-
-        .about-cta {
-            padding: 80px 0;
-
-            background:
-                linear-gradient(
-                    135deg,
-                    #2563EB,
-                    #1D4ED8
-                );
-
-            color: white;
-
-            text-align: center;
-        }
-
-        .about-cta h2 {
-            margin-bottom: 15px;
-
-            font-size:
-                clamp(30px, 4vw, 45px);
-        }
-
-        .about-cta p {
-            max-width: 600px;
-
-            margin: 0 auto 28px;
-
-            color:
-                rgba(255,255,255,.75);
-        }
-
-        .about-cta .primary-button {
-            background: white;
-
-            color: var(--primary);
-        }
-
-        @media (max-width: 800px) {
-
-            .about-grid {
-                grid-template-columns: 1fr;
-
-                gap: 40px;
-            }
-
-            .about-content {
-                text-align: center;
-            }
-
-            .mission-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .values-list {
-                grid-template-columns: 1fr;
-            }
-
-        }
-
-        @media (max-width: 500px) {
-
-            .page-hero {
-                padding:
-                    65px 0;
-            }
-
-            .about-visual {
-                min-height: 330px;
-            }
-
-            .about-card {
-                width: 280px;
-
-                padding: 28px;
-            }
-
-            .floating-top {
-                right: 0;
-            }
-
-            .floating-bottom {
-                left: 0;
-            }
-
-        }
-
-    </style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn about Smart Paisa Guide, our mission to make personal finance, investing, mutual funds, taxes and money management easier to understand for Indians.">
+<meta name="keywords" content="about Smart Paisa Guide, personal finance India, investing education India, financial education">
+<meta name="author" content="Smart Paisa Guide">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://smartpaisaguide.in/pages/about.html">
+<link rel="icon" type="image/png" href="../assets/icons/smart-paisa-icon.png">
+<link rel="stylesheet" href="../assets/css/variables.css">
+<link rel="stylesheet" href="../assets/css/reset.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+<title>About Smart Paisa Guide | Learn Smart. Invest Better.</title>
+<style>
+.about-hero{padding:80px 0 75px;background:radial-gradient(circle at 85% 20%,rgba(37,99,235,.10),transparent 28%),linear-gradient(135deg,#eff6ff 0%,#fff 55%,#ecfdf5 100%)}
+.about-hero-inner{max-width:900px;margin:auto;text-align:center}.about-label,.section-label{display:inline-block;margin-bottom:14px;color:var(--primary);font-size:12px;font-weight:800;letter-spacing:1.5px}.about-hero h1{max-width:850px;margin:0 auto 22px;font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-2.5px}.about-hero p{max-width:760px;margin:auto;color:var(--muted);font-size:19px;line-height:1.75}
+.about-section{padding:80px 0}.about-section.soft{background:#f8fafc}.about-section.green{background:#ecfdf5}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}.about-copy h2,.about-section-heading h2{margin:0 0 18px;font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-1px}.about-copy p{margin-bottom:18px;color:var(--muted);font-size:16px;line-height:1.8}.about-highlight{padding:30px;border:1px solid rgba(37,99,235,.12);border-radius:22px;background:#fff;box-shadow:0 18px 45px rgba(15,23,42,.07)}.about-highlight-icon{width:58px;height:58px;margin-bottom:20px;border-radius:16px;background:var(--primary);overflow:hidden}.about-highlight-icon img{width:100%;height:100%;object-fit:cover;display:block}.about-highlight h3{margin:0 0 10px;font-size:22px}.about-highlight p{margin:0;color:var(--muted);line-height:1.7}
+.about-section-heading{max-width:700px;margin:0 auto 40px;text-align:center}.about-section-heading p{margin:0;color:var(--muted);line-height:1.7}.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.value-card{padding:30px;border:1px solid var(--border);border-radius:18px;background:#fff;transition:transform .2s ease,box-shadow .2s ease}.value-card:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(15,23,42,.08)}.value-number{width:42px;height:42px;display:grid;place-items:center;margin-bottom:18px;border-radius:12px;background:#eff6ff;color:var(--primary);font-weight:800}.value-card h3{margin:0 0 10px;font-size:20px}.value-card p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.topic-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.topic-card{padding:24px;border:1px solid var(--border);border-radius:16px;background:#fff}.topic-card span{display:block;margin-bottom:9px;color:var(--primary);font-size:11px;font-weight:800;letter-spacing:1px}.topic-card h3{margin:0 0 8px;font-size:18px}.topic-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}.promise-box{max-width:850px;margin:auto;padding:40px;border-radius:24px;background:#0f172a;color:#fff;text-align:center}.promise-box h2{margin:0 0 15px;font-size:34px}.promise-box p{max-width:680px;margin:auto;color:#cbd5e1;line-height:1.75}.about-cta{padding:75px 0;text-align:center;background:linear-gradient(135deg,#eff6ff,#fff 50%,#ecfdf5)}.about-cta h2{margin:0 0 13px;font-size:36px}.about-cta p{max-width:650px;margin:0 auto 25px;color:var(--muted);line-height:1.7}.about-cta-button{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:10px;background:var(--primary);color:#fff;font-weight:700;text-decoration:none}.about-cta-button:hover{opacity:.92}
+.brand-icon{width:42px;height:42px;display:grid;place-items:center;overflow:hidden;border-radius:12px;background:var(--primary);box-shadow:0 6px 15px rgba(37,99,235,.25)}.brand-icon img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}.value-grid{grid-template-columns:repeat(2,1fr)}.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.about-hero{padding:55px 0}.about-section{padding:60px 0}.value-grid,.topic-grid{grid-template-columns:1fr}.about-highlight,.promise-box{padding:26px}.about-cta{padding:55px 0}}
+</style>
 </head>
-
-
 <body>
+<header class="site-header">
+<div class="container header-container">
+<a href="../index.html" class="brand"><span class="brand-icon"><img src="../assets/icons/smart-paisa-icon.png" alt="Smart Paisa Guide logo"></span><span class="brand-text"><strong>Smart Paisa</strong><small>Guide</small></span></a>
+<nav class="desktop-nav"><a href="../index.html">Home</a><a href="learn.html">Learn</a><a href="calculators.html">Calculators</a><a href="blog.html">Blog</a><a href="about.html" class="active">About</a><a href="contact.html">Contact</a></nav>
+<a href="learn.html" class="header-button">Start Learning</a>
+<button class="mobile-menu-button" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+</div>
+<div class="mobile-nav"><a href="../index.html">Home</a><a href="learn.html">Learn</a><a href="calculators.html">Calculators</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+</header>
+<main>
+<section class="about-hero"><div class="container about-hero-inner"><span class="about-label">ABOUT SMART PAISA GUIDE</span><h1>Making Money Matters Easier to Understand</h1><p>Smart Paisa Guide is an educational personal-finance website created to make investing, saving, taxes, mutual funds and everyday money decisions easier to understand — especially for Indian readers.</p></div></section>
+<section class="about-section"><div class="container about-grid"><div class="about-copy"><span class="section-label">OUR MISSION</span><h2>Financial knowledge should not feel complicated.</h2><p>Personal finance is filled with terminology, calculations and decisions that can feel confusing when you are just getting started.</p><p>Our goal is to break those topics into simple, practical explanations so readers can understand the basics before making their own financial decisions.</p><p>We believe that better financial decisions begin with better financial understanding.</p></div><div class="about-highlight"><div class="about-highlight-icon"><img src="../assets/icons/smart-paisa-icon.png" alt="Smart Paisa Guide"></div><h3>Learn Smart. Invest Better. Grow Wealth.</h3><p>That is the idea behind Smart Paisa Guide: provide clear educational resources that help readers build stronger financial knowledge over time.</p></div></div></section>
+<section class="about-section soft"><div class="container"><div class="about-section-heading"><span class="section-label">WHAT WE BELIEVE</span><h2>Simple principles behind the website</h2><p>We want Smart Paisa Guide to be useful to a beginner without sacrificing clarity or responsible financial information.</p></div><div class="value-grid"><div class="value-card"><div class="value-number">01</div><h3>Keep It Simple</h3><p>Complex financial topics should be explained in straightforward language with practical examples.</p></div><div class="value-card"><div class="value-number">02</div><h3>Educate First</h3><p>Our content is designed to help readers understand concepts rather than simply tell them what to buy or sell.</p></div><div class="value-card"><div class="value-number">03</div><h3>Respect Risk</h3><p>Investing involves risk. We aim to explain both potential opportunities and the risks that come with them.</p></div></div></div></section>
+<section class="about-section"><div class="container"><div class="about-section-heading"><span class="section-label">WHAT YOU'LL FIND HERE</span><h2>Topics built around real financial questions</h2><p>The website is being developed as a practical learning resource covering the areas people commonly encounter in their financial journey.</p></div><div class="topic-grid"><div class="topic-card"><span>INVESTING</span><h3>Stock Market</h3><p>Learn stocks, exchanges, market basics, investing concepts and common risks.</p></div><div class="topic-card"><span>MUTUAL FUNDS</span><h3>SIP &amp; Mutual Funds</h3><p>Understand SIPs, lump-sum investing, mutual fund basics and long-term investing.</p></div><div class="topic-card"><span>PERSONAL FINANCE</span><h3>Saving &amp; Money</h3><p>Practical ideas around saving, budgeting, emergency funds and money management.</p></div><div class="topic-card"><span>TAX</span><h3>Income Tax</h3><p>Simple educational explanations of common Indian income-tax concepts and terminology.</p></div></div></div></section>
+<section class="about-section green"><div class="container"><div class="about-section-heading"><span class="section-label">OUR APPROACH</span><h2>Built for people who are still learning</h2><p>Whether you are opening your first demat account, starting your first SIP or simply trying to understand a tax term, our aim is to give you a clear starting point.</p></div><div class="value-grid"><div class="value-card"><div class="value-number">A</div><h3>Understand</h3><p>Start with the meaning of the concept and understand why it matters.</p></div><div class="value-card"><div class="value-number">B</div><h3>Compare</h3><p>Look at examples, alternatives, costs and risks before reaching a conclusion.</p></div><div class="value-card"><div class="value-number">C</div><h3>Decide</h3><p>Use the knowledge to make decisions that fit your own financial circumstances and goals.</p></div></div></div></section>
+<section class="about-section"><div class="container"><div class="promise-box"><h2>Our promise to readers</h2><p>Smart Paisa Guide is an educational resource. We do not promise guaranteed returns, risk-free investments or quick profits. Financial decisions should always consider your individual situation, goals and risk tolerance.</p></div></div></section>
+<section class="about-cta"><div class="container"><span class="section-label">START LEARNING</span><h2>Ready to improve your financial knowledge?</h2><p>Explore our guides, calculators and articles to build your understanding one topic at a time.</p><a href="learn.html" class="about-cta-button">Explore Learning →</a></div></section>
+</main>
+<footer class="site-footer">
+    <div class="container">
 
+        <div class="footer-main">
 
-    <!-- ================= HEADER ================= -->
-
-    <header class="site-header">
-
-        <div class="container header-container">
-
-            <a href="../index.html" class="brand">
-
-                <span class="brand-icon">₹</span>
-
-                <span class="brand-text">
-                    <strong>Smart Paisa</strong>
-                    <small>Guide</small>
-                </span>
-
-            </a>
-
-
-            <nav class="desktop-nav">
-
-                <a href="../index.html">
-                    Home
+            <div class="footer-brand">
+                <a href="../index.html" class="brand">
+                    <img src="../assets/icons/smart-paisa-icon.png"
+                         alt="Smart Paisa Guide"
+                         class="brand-icon">
+                    <span class="brand-text">
+                        <strong>Smart Paisa</strong>
+                        <small>Guide</small>
+                    </span>
                 </a>
 
-                <a href="learn.html">
-                    Learn
+                <p>Learn Smart. Invest Better. Grow Wealth.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Learn</h4>
+                
+                <a href="../pages/articles/stock-market-beginners-guide.html">
+                    Stock Market
                 </a>
 
-                <a href="calculators.html">
-                    Calculators
+                <a href="../pages/learn.html">
+                    Mutual Funds
                 </a>
 
-                <a href="blog.html">
-                    Blog
+                <a href="../pages/learn.html">
+                    Personal Finance
                 </a>
 
-                <a href="about.html"
-                   class="active">
-                    About
+                <a href="../pages/learn.html">
+                    Income Tax
                 </a>
+            </div>
 
-                <a href="contact.html">
-                    Contact
-                </a>
-
-            </nav>
-
-
-            <a href="learn.html"
-               class="header-button">
-
-                Start Learning
-
+            <div class="footer-column">
+                <h4>Tools</h4>
+                <a href="../pages/calculators/sip-calculator.html">
+                SIP Calculator
             </a>
 
-
-            <button class="mobile-menu-button"
-                    aria-label="Open navigation menu">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </button>
-
-        </div>
-
-
-        <div class="mobile-nav">
-
-            <a href="../index.html">
-                Home
+            <a href="../pages/calculators/emi-calculator.html">
+                EMI Calculator
             </a>
 
-            <a href="learn.html">
-                Learn
+            <a href="../pages/calculators/fd-calculator.html">
+                FD Calculator
             </a>
 
-            <a href="calculators.html">
-                Calculators
+            <a href="../pages/calculators/income-tax-calculator.html">
+                Tax Calculator
+            </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+               <a href="../pages/about.html">
+                About Us
             </a>
 
-            <a href="blog.html">
-                Blog
-            </a>
-
-            <a href="about.html">
-                About
-            </a>
-
-            <a href="contact.html">
+            <a href="../pages/contact.html">
                 Contact
             </a>
 
-        </div>
+            <a href="../pages/privacy-policy.html">
+                Privacy Policy
+            </a>
 
-    </header>
+            <a href="../pages/disclaimer.html">
+                Disclaimer
+            </a>
 
-
-
-    <main>
-
-
-        <!-- ================= PAGE HERO ================= -->
-
-        <section class="page-hero">
-
-            <div class="container">
-
-                <span class="section-label">
-                    ABOUT SMART PAISA GUIDE
-                </span>
-
-                <h1>
-                    Money doesn't have to be
-                    <span>complicated.</span>
-                </h1>
-
-                <p>
-                    Smart Paisa Guide was created to make
-                    personal finance easier to understand,
-                    so you can make informed decisions
-                    about your money and your future.
-                </p>
-
+            <a href="../pages/terms-and-conditions.html">
+                Terms & Conditions
+            </a>
             </div>
-
-        </section>
-
-
-
-        <!-- ================= INTRO ================= -->
-
-        <section class="about-intro section">
-
-            <div class="container about-grid">
-
-
-                <div class="about-content">
-
-                    <span class="section-label">
-                        OUR PURPOSE
-                    </span>
-
-                    <h2>
-                        Financial knowledge
-                        <span>for everyone.</span>
-                    </h2>
-
-                    <p>
-                        Money affects almost every important
-                        decision we make. Yet financial concepts
-                        are often explained using complicated
-                        terminology that makes them difficult
-                        for beginners to understand.
-                    </p>
-
-                    <p>
-                        Smart Paisa Guide aims to change that.
-                        We explain personal finance, investing,
-                        mutual funds, taxes, loans and other
-                        money topics in clear and practical
-                        language.
-                    </p>
-
-                    <p>
-                        Our goal is not to tell you what to buy
-                        or where to invest. Instead, we want to
-                        help you understand the concepts so you
-                        can make better-informed financial
-                        decisions for yourself.
-                    </p>
-
-                </div>
-
-
-                <div class="about-visual">
-
-
-                    <div class="about-card">
-
-                        <div class="about-card-icon">
-                            ₹
-                        </div>
-
-                        <h3>
-                            Smart Money.
-                            Better Future.
-                        </h3>
-
-                        <p>
-                            Learn the fundamentals of money,
-                            investing and financial planning
-                            without unnecessary jargon.
-                        </p>
-
-                    </div>
-
-
-                    <div class="about-floating floating-top">
-
-                        <strong>
-                            📚 Learn
-                        </strong>
-
-                        <small>
-                            Simple financial education
-                        </small>
-
-                    </div>
-
-
-                    <div class="about-floating floating-bottom">
-
-                        <strong>
-                            📈 Grow
-                        </strong>
-
-                        <small>
-                            Build better money habits
-                        </small>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- ================= MISSION ================= -->
-
-        <section class="mission-section section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div>
-
-                        <span class="section-label">
-                            WHAT WE DO
-                        </span>
-
-                        <h2>
-                            Built around your financial journey.
-                        </h2>
-
-                    </div>
-
-                </div>
-
-
-                <div class="mission-grid">
-
-
-                    <div class="mission-card">
-
-                        <div class="mission-icon">
-                            📖
-                        </div>
-
-                        <h3>
-                            Explain
-                        </h3>
-
-                        <p>
-                            We break down financial concepts
-                            into simple explanations that are
-                            easy for beginners to follow.
-                        </p>
-
-                    </div>
-
-
-                    <div class="mission-card">
-
-                        <div class="mission-icon">
-                            🧮
-                        </div>
-
-                        <h3>
-                            Calculate
-                        </h3>
-
-                        <p>
-                            Our calculators will help you
-                            estimate EMIs, SIP returns,
-                            investments and other financial
-                            numbers.
-                        </p>
-
-                    </div>
-
-
-                    <div class="mission-card">
-
-                        <div class="mission-icon">
-                            🚀
-                        </div>
-
-                        <h3>
-                            Empower
-                        </h3>
-
-                        <p>
-                            We want you to develop the knowledge
-                            and confidence to make your own
-                            financial decisions.
-                        </p>
-
-                    </div>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- ================= VALUES ================= -->
-
-        <section class="values-section section">
-
-            <div class="container">
-
-                <div class="values-container">
-
-                    <span class="section-label">
-                        OUR APPROACH
-                    </span>
-
-                    <h2>
-                        What you can expect from us.
-                    </h2>
-
-                    <p>
-                        We're building Smart Paisa Guide around
-                        a few principles that matter when it
-                        comes to financial information.
-                    </p>
-
-
-                    <div class="values-list">
-
-
-                        <div class="value-item">
-
-                            <div class="value-check">
-                                ✓
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    Simple language
-                                </strong>
-
-                                <span>
-                                    Finance concepts explained
-                                    without unnecessary jargon.
-                                </span>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="value-item">
-
-                            <div class="value-check">
-                                ✓
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    Practical examples
-                                </strong>
-
-                                <span>
-                                    Real-world examples that
-                                    make numbers easier to understand.
-                                </span>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="value-item">
-
-                            <div class="value-check">
-                                ✓
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    Transparency
-                                </strong>
-
-                                <span>
-                                    Clear information about
-                                    how our website operates.
-                                </span>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="value-item">
-
-                            <div class="value-check">
-                                ✓
-                            </div>
-
-                            <div>
-
-                                <strong>
-                                    Responsible information
-                                </strong>
-
-                                <span>
-                                    Financial education should
-                                    help people understand risk.
-                                </span>
-
-                            </div>
-
-                        </div>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- ================= CTA ================= -->
-
-        <section class="about-cta">
-
-            <div class="container">
-
-                <h2>
-                    Ready to get smarter with money?
-                </h2>
-
-                <p>
-                    Explore our guides and start building
-                    your financial knowledge today.
-                </p>
-
-                <a href="learn.html"
-                   class="primary-button">
-
-                    Start Learning →
-
-                </a>
-
-            </div>
-
-        </section>
-
-
-    </main>
-
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer class="site-footer">
-
-        <div class="container">
-
-
-            <div class="footer-main">
-
-
-                <div class="footer-brand">
-
-                    <a href="../index.html"
-                       class="brand">
-
-                        <span class="brand-icon">
-                            ₹
-                        </span>
-
-                        <span class="brand-text">
-
-                            <strong>
-                                Smart Paisa
-                            </strong>
-
-                            <small>
-                                Guide
-                            </small>
-
-                        </span>
-
-                    </a>
-
-
-                    <p>
-                        Learn Smart. Invest Better.
-                        Grow Wealth.
-                    </p>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h4>
-                        Learn
-                    </h4>
-
-                    <a href="learn.html">
-                        Stock Market
-                    </a>
-
-                    <a href="learn.html">
-                        Mutual Funds
-                    </a>
-
-                    <a href="learn.html">
-                        Personal Finance
-                    </a>
-
-                    <a href="learn.html">
-                        Income Tax
-                    </a>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h4>
-                        Tools
-                    </h4>
-
-                    <a href="calculators.html">
-                        SIP Calculator
-                    </a>
-
-                    <a href="calculators.html">
-                        EMI Calculator
-                    </a>
-
-                    <a href="calculators.html">
-                        FD Calculator
-                    </a>
-
-                    <a href="calculators.html">
-                        Tax Calculator
-                    </a>
-
-                </div>
-
-
-                <div class="footer-column">
-
-                    <h4>
-                        Company
-                    </h4>
-
-                    <a href="about.html">
-                        About Us
-                    </a>
-
-                    <a href="contact.html">
-                        Contact
-                    </a>
-
-                    <a href="#">
-                        Privacy Policy
-                    </a>
-
-                    <a href="#">
-                        Disclaimer
-                    </a>
-
-                </div>
-
-
-            </div>
-
-
-            <div class="footer-bottom">
-
-                <span>
-                    © 2026 Smart Paisa Guide.
-                    All rights reserved.
-                </span>
-
-                <span>
-                    Made for smarter financial decisions.
-                </span>
-
-            </div>
-
 
         </div>
 
-    </footer>
+        <div class="footer-bottom">
+            <span>© 2026 Smart Paisa Guide. All rights reserved.</span>
+            <span>Made for smarter financial decisions.</span>
+        </div>
 
+    </div>
+</footer>
 
-
-    <script src="../assets/js/main.js"></script>
-
+<script src="../assets/js/main.js"></script>
 </body>
-
 </html>

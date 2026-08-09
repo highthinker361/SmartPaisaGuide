@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Calculate estimated SIP maturity value, total investment and potential returns.">
+<meta name="author" content="Smart Paisa Guide">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://smartpaisaguide.in/pages/calculators/sip-calculator.html">
+<title>SIP Calculator | Smart Paisa Guide</title>
+<link rel="stylesheet" href="../../assets/css/variables.css">
+<link rel="stylesheet" href="../../assets/css/reset.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/responsive.css">
+
+<style>
+.calculator-hero {
+    padding: 65px 0 50px;
+    background: linear-gradient(135deg,#EFF6FF 0%,#FFFFFF 55%,#ECFDF5 100%);
+}
+.calc-wrap { max-width: 1050px; margin: 0 auto; }
+.calc-eyebrow {
+    display:inline-block; color:var(--primary); font-size:11px;
+    font-weight:800; letter-spacing:1.4px; margin-bottom:14px;
+}
+.calculator-hero h1 {
+    margin:0 0 14px; font-size:clamp(36px,5vw,52px);
+    line-height:1.08; letter-spacing:-1.8px;
+}
+.calculator-hero p {
+    max-width:760px; margin:0; color:var(--muted);
+    font-size:17px; line-height:1.7;
+}
+.calculator-section { padding:55px 0 80px; background:#fff; }
+.calc-grid {
+    display:grid; grid-template-columns:minmax(0,1fr) 330px;
+    gap:28px; align-items:start;
+}
+.calc-card {
+    padding:30px; border:1px solid var(--border); border-radius:18px;
+    background:#fff; box-shadow:0 10px 30px rgba(15,23,42,.05);
+}
+.calc-card h2 { margin:0 0 24px; font-size:24px; }
+.form-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.field { display:flex; flex-direction:column; gap:7px; }
+.field.full { grid-column:1/-1; }
+.field label { font-size:13px; font-weight:700; color:var(--text); }
+.field input, .field select {
+    width:100%; box-sizing:border-box; min-height:46px;
+    padding:10px 12px; border:1px solid var(--border);
+    border-radius:9px; background:#fff; color:var(--text);
+    font:inherit; outline:none;
+}
+.field input:focus, .field select:focus {
+    border-color:var(--primary);
+    box-shadow:0 0 0 3px rgba(37,99,235,.10);
+}
+.calc-button {
+    width:100%; min-height:48px; margin-top:22px; border:0;
+    border-radius:10px; background:var(--primary); color:#fff;
+    font-weight:800; cursor:pointer; font:inherit;
+}
+.calc-button:hover { opacity:.92; }
+.results {
+    padding:25px; border-radius:16px; background:#F8FAFC;
+    border:1px solid var(--border);
+}
+.results h3 { margin:0 0 18px; font-size:19px; }
+.result-row {
+    display:flex; justify-content:space-between; gap:15px;
+    padding:13px 0; border-bottom:1px solid var(--border);
+    font-size:14px;
+}
+.result-row:last-child { border-bottom:0; }
+.result-row span:first-child { color:var(--muted); }
+.result-row strong { text-align:right; }
+.result-main {
+    margin-bottom:16px; padding:20px; border-radius:12px;
+    background:#fff; border:1px solid var(--border);
+}
+.result-main small {
+    display:block; margin-bottom:6px; color:var(--muted);
+    font-size:11px; font-weight:700; letter-spacing:.8px;
+    text-transform:uppercase;
+}
+.result-main strong { font-size:28px; }
+.calc-note {
+    margin-top:25px; padding:18px 20px; border-left:4px solid var(--primary);
+    border-radius:10px; background:#F8FAFC; color:var(--muted);
+    font-size:12px; line-height:1.7;
+}
+.calc-links {
+    display:grid; grid-template-columns:repeat(3,1fr); gap:14px;
+    margin-top:30px;
+}
+.calc-links a {
+    padding:17px; border:1px solid var(--border); border-radius:12px;
+    color:var(--text); text-decoration:none; font-size:13px; font-weight:700;
+    background:#fff;
+}
+.calc-links a:hover { color:var(--primary); border-color:var(--primary); }
+.error {
+    display:none; margin-top:15px; padding:12px 14px; border-radius:8px;
+    background:#FEF2F2; color:#991B1B; font-size:13px;
+}
+@media(max-width:850px) {
+    .calc-grid { grid-template-columns:1fr; }
+}
+@media(max-width:600px) {
+    .form-grid { grid-template-columns:1fr; }
+    .field.full { grid-column:auto; }
+    .calc-card { padding:22px; }
+    .calc-links { grid-template-columns:1fr; }
+}
+</style>
+
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-container">
+        <a href="../../index.html" class="brand">
+            <img src="../../assets/icons/smart-paisa-icon.png"
+                 alt="Smart Paisa Guide"
+                 class="brand-icon">
+            <span class="brand-text">
+                <strong>Smart Paisa</strong>
+                <small>Guide</small>
+            </span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="../../index.html">Home</a>
+            <a href="../learn.html">Learn</a>
+            <a href="../calculators.html" class="active">Calculators</a>
+            <a href="../blog.html">Blog</a>
+            <a href="../about.html">About</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <a href="../learn.html" class="header-button">Start Learning</a>
+
+        <button class="mobile-menu-button" aria-label="Open navigation menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+
+    <div class="mobile-nav">
+        <a href="../../index.html">Home</a>
+        <a href="../learn.html">Learn</a>
+        <a href="../calculators.html">Calculators</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+    </div>
+</header>
+
+<main>
+<section class="calculator-hero">
+  <div class="container calc-wrap">
+    <span class="calc-eyebrow">INVESTMENT CALCULATOR</span>
+    <h1>SIP Calculator</h1>
+    <p>Estimate how your monthly SIP investment could grow over time using an assumed annual return.</p>
+  </div>
+</section>
+<section class="calculator-section">
+  <div class="container calc-wrap">
+    <div class="calc-grid">
+      <div class="calc-card">
+        
+<h2>SIP Investment Details</h2>
+<div class="form-grid">
+  <div class="field">
+    <label for="monthly">Monthly investment (₹)</label>
+    <input id="monthly" type="number" min="1" step="100" value="5000">
+  </div>
+  <div class="field">
+    <label for="sipRate">Expected annual return (%)</label>
+    <input id="sipRate" type="number" min="0" step="0.1" value="12">
+  </div>
+  <div class="field">
+    <label for="sipYears">Investment period (years)</label>
+    <input id="sipYears" type="number" min="1" step="1" value="10">
+  </div>
+</div>
+<button class="calc-button" onclick="calculateSIP()">Calculate SIP</button>
+<div id="sipError" class="error"></div>
+
+      </div>
+      <aside class="results">
+        
+<h3>Estimated Result</h3>
+<div class="result-main">
+  <small>Estimated maturity value</small>
+  <strong id="sipMaturity">₹0</strong>
+</div>
+<div class="result-row"><span>Total invested</span><strong id="sipInvested">₹0</strong></div>
+<div class="result-row"><span>Estimated returns</span><strong id="sipReturns">₹0</strong></div>
+<div class="result-row"><span>Investment period</span><strong id="sipPeriod">0 years</strong></div>
+
+      </aside>
+    </div>
+    <div class="calc-note">
+      <strong>Educational calculator:</strong> Results are estimates based on the values you enter and the assumptions shown. Actual outcomes can differ because of taxes, fees, rate changes, timing, market performance and individual circumstances.
+    </div>
+    <div class="calc-links">
+      <a href="sip-calculator.html">SIP Calculator →</a>
+      <a href="emi-calculator.html">EMI Calculator →</a>
+      <a href="fd-calculator.html">FD Calculator →</a>
+      <a href="income-tax-calculator.html">Income Tax Calculator →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="brand">
+                    <img src="../assets/icons/smart-paisa-icon.png"
+                         alt="Smart Paisa Guide"
+                         class="brand-icon">
+                    <span class="brand-text">
+                        <strong>Smart Paisa</strong>
+                        <small>Guide</small>
+                    </span>
+                </a>
+
+                <p>Learn Smart. Invest Better. Grow Wealth.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Learn</h4>
+                
+                <a href="../../pages/articles/stock-market-beginners-guide.html">
+                    Stock Market
+                </a>
+
+                <a href="../../pages/learn.html">
+                    Mutual Funds
+                </a>
+
+                <a href="../../pages/learn.html">
+                    Personal Finance
+                </a>
+
+                <a href="../../pages/learn.html">
+                    Income Tax
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Tools</h4>
+                <a href="../../pages/calculators/sip-calculator.html">
+                SIP Calculator
+            </a>
+
+            <a href="../../pages/calculators/emi-calculator.html">
+                EMI Calculator
+            </a>
+
+            <a href="../../pages/calculators/fd-calculator.html">
+                FD Calculator
+            </a>
+
+            <a href="../../pages/calculators/income-tax-calculator.html">
+                Tax Calculator
+            </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+               <a href="../../pages/about.html">
+                About Us
+            </a>
+
+            <a href="../../pages/contact.html">
+                Contact
+            </a>
+
+            <a href="../../pages/privacy-policy.html">
+                Privacy Policy
+            </a>
+
+            <a href="../../pages/disclaimer.html">
+                Disclaimer
+            </a>
+
+            <a href="../../pages/terms-and-conditions.html">
+                Terms & Conditions
+            </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Smart Paisa Guide. All rights reserved.</span>
+            <span>Made for smarter financial decisions.</span>
+        </div>
+
+    </div>
+</footer>
+
+
+
+<script src="../../assets/js/main.js"></script>
+
+<script>
+
+function money(n) {
+    return "₹" + Math.round(n).toLocaleString("en-IN");
+}
+function validNumber(id) {
+    const v = Number(document.getElementById(id).value);
+    return Number.isFinite(v) && v >= 0 ? v : NaN;
+}
+function calculateSIP() {
+    const monthly = validNumber("monthly");
+    const annual = validNumber("sipRate");
+    const years = validNumber("sipYears");
+    const error = document.getElementById("sipError");
+
+    if (!(monthly > 0) || !(annual >= 0) || !(years > 0)) {
+        error.textContent = "Please enter valid positive values.";
+        error.style.display = "block";
+        return;
+    }
+    error.style.display = "none";
+
+    const months = Math.round(years * 12);
+    const r = annual / 100 / 12;
+    let maturity;
+    if (r === 0) {
+        maturity = monthly * months;
+    } else {
+        maturity = monthly * (((Math.pow(1 + r, months) - 1) / r) * (1 + r));
+    }
+    const invested = monthly * months;
+    document.getElementById("sipMaturity").textContent = money(maturity);
+    document.getElementById("sipInvested").textContent = money(invested);
+    document.getElementById("sipReturns").textContent = money(Math.max(0, maturity - invested));
+    document.getElementById("sipPeriod").textContent = years + " years";
+}
+calculateSIP();
+
+</script>
+</body>
+</html>
