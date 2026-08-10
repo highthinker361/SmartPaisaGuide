@@ -1,1209 +1,1003 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Smart Paisa Guide Privacy Policy explaining how information is collected, used and protected when you use our website.">
-
-    <meta name="robots"
-          content="index, follow">
-
-    <title>
-        Privacy Policy | Smart Paisa Guide
-    </title>
-
-    <link rel="icon"
-          type="image/png"
-          href="../assets/icons/smart-paisa-icon.png">
-
-    <link rel="stylesheet"
-          href="../assets/css/variables.css">
-
-    <link rel="stylesheet"
-          href="../assets/css/reset.css">
-
-    <link rel="stylesheet"
-          href="../assets/css/style.css">
-
-    <link rel="stylesheet"
-          href="../assets/css/responsive.css">
-
-
-    <style>
-
-        /* =====================================================
-           PRIVACY HERO
-        ===================================================== */
-
-        .legal-hero {
-
-            padding: 75px 0 65px;
-
-            background:
-                linear-gradient(
-                    135deg,
-                    #EFF6FF 0%,
-                    #FFFFFF 55%,
-                    #ECFDF5 100%
-                );
-
-            border-bottom:
-                1px solid
-                var(--border);
-
-        }
-
-
-        .legal-hero-container {
-
-            max-width: 900px;
-
-            margin: 0 auto;
-
-        }
-
-
-        .legal-label {
-
-            display: inline-block;
-
-            margin-bottom: 16px;
-
-            color: var(--primary);
-
-            font-size: 12px;
-
-            font-weight: 800;
-
-            letter-spacing: 1.5px;
-
-        }
-
-
-        .legal-hero h1 {
-
-            margin-bottom: 18px;
-
-            font-size:
-                clamp(40px, 5vw, 58px);
-
-            line-height: 1.08;
-
-            letter-spacing: -2px;
-
-        }
-
-
-        .legal-intro {
-
-            max-width: 760px;
-
-            margin-bottom: 25px;
-
-            color: var(--muted);
-
-            font-size: 18px;
-
-            line-height: 1.75;
-
-        }
-
-
-        .legal-updated {
-
-            display: inline-flex;
-
-            align-items: center;
-
-            gap: 8px;
-
-            padding: 9px 14px;
-
-            border:
-                1px solid
-                #BFDBFE;
-
-            border-radius: 999px;
-
-            background: #EFF6FF;
-
-            color: #1D4ED8;
-
-            font-size: 12px;
-
-            font-weight: 700;
-
-        }
-
-
-        /* =====================================================
-           LEGAL CONTENT
-        ===================================================== */
-
-        .legal-section {
-
-            padding: 70px 0 90px;
-
-            background: #FFFFFF;
-
-        }
-
-
-        .legal-layout {
-
-            display: grid;
-
-            grid-template-columns:
-                minmax(0, 1fr)
-                250px;
-
-            gap: 60px;
-
-            align-items: start;
-
-        }
-
-
-        .legal-content {
-
-            max-width: 780px;
-
-            color: var(--text);
-
-            font-size: 16px;
-
-            line-height: 1.85;
-
-        }
-
-
-        .legal-content h2 {
-
-            margin:
-                45px 0 15px;
-
-            font-size: 28px;
-
-            line-height: 1.25;
-
-            letter-spacing: -.5px;
-
-        }
-
-
-        .legal-content h2:first-child {
-
-            margin-top: 0;
-
-        }
-
-
-        .legal-content h3 {
-
-            margin:
-                30px 0 10px;
-
-            font-size: 20px;
-
-        }
-
-
-        .legal-content p {
-
-            margin-bottom: 20px;
-
-        }
-
-
-        .legal-content ul {
-
-            margin:
-                0 0 25px;
-
-            padding-left: 25px;
-
-        }
-
-
-        .legal-content li {
-
-            margin-bottom: 10px;
-
-        }
-
-
-        .legal-content strong {
-
-            font-weight: 750;
-
-        }
-
-
-        /* =====================================================
-           HIGHLIGHT BOX
-        ===================================================== */
-
-        .legal-note {
-
-            margin: 30px 0;
-
-            padding: 22px 24px;
-
-            border-left:
-                4px solid
-                var(--primary);
-
-            border-radius: 12px;
-
-            background: #EFF6FF;
-
-        }
-
-
-        .legal-note strong {
-
-            display: block;
-
-            margin-bottom: 7px;
-
-            color: var(--text);
-
-        }
-
-
-        /* =====================================================
-           IMPORTANT BOX
-        ===================================================== */
-
-        .legal-important {
-
-            margin: 30px 0;
-
-            padding: 22px 24px;
-
-            border:
-                1px solid
-                #BBF7D0;
-
-            border-left:
-                4px solid
-                #16A34A;
-
-            border-radius: 12px;
-
-            background: #F0FDF4;
-
-        }
-
-
-        /* =====================================================
-           SIDEBAR
-        ===================================================== */
-
-        .legal-sidebar {
-
-            position: sticky;
-
-            top: 25px;
-
-        }
-
-
-        .legal-toc {
-
-            padding: 22px;
-
-            border:
-                1px solid
-                var(--border);
-
-            border-radius: 16px;
-
-            background: #FAFAFA;
-
-        }
-
-
-        .legal-toc-title {
-
-            margin-bottom: 16px;
-
-            color: var(--text);
-
-            font-size: 13px;
-
-            font-weight: 800;
-
-        }
-
-
-        .legal-toc a {
-
-            display: block;
-
-            margin-bottom: 11px;
-
-            color: var(--muted);
-
-            font-size: 12px;
-
-            line-height: 1.5;
-
-            text-decoration: none;
-
-            transition:
-                color .2s ease,
-                transform .2s ease;
-
-        }
-
-
-        .legal-toc a:hover {
-
-            color: var(--primary);
-
-            transform: translateX(3px);
-
-        }
-
-
-        /* =====================================================
-           CONTACT CARD
-        ===================================================== */
-
-        .privacy-contact {
-
-            margin-top: 45px;
-
-            padding: 25px;
-
-            border:
-                1px solid
-                var(--border);
-
-            border-radius: 16px;
-
-            background:
-                linear-gradient(
-                    135deg,
-                    #F8FAFC,
-                    #FFFFFF
-                );
-
-        }
-
-
-        .privacy-contact h3 {
-
-            margin:
-                0 0 8px;
-
-            font-size: 19px;
-
-        }
-
-
-        .privacy-contact p {
-
-            margin-bottom: 12px;
-
-            color: var(--muted);
-
-        }
-
-
-        .privacy-contact a {
-
-            color: var(--primary);
-
-            font-weight: 700;
-
-            text-decoration: none;
-
-        }
-
-
-        .privacy-contact a:hover {
-
-            text-decoration: underline;
-
-        }
-
-
-        /* =====================================================
-           MOBILE
-        ===================================================== */
-
-        @media (max-width: 900px) {
-
-            .legal-layout {
-
-                grid-template-columns: 1fr;
-
-            }
-
-            .legal-sidebar {
-
-                position: static;
-
-                order: -1;
-
-            }
-
-            .legal-toc {
-
-                display: none;
-
-            }
-
-        }
-
-
-        @media (max-width: 600px) {
-
-            .legal-hero {
-
-                padding:
-                    55px 0
-                    45px;
-
-            }
-
-            .legal-section {
-
-                padding:
-                    50px 0
-                    65px;
-
-            }
-
-            .legal-content {
-
-                font-size: 15px;
-
-            }
-
-            .legal-content h2 {
-
-                font-size: 25px;
-
-            }
-
-        }
-
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Read the Smart Paisa Guide privacy policy covering website usage, cookies, analytics, advertising, Google AdSense, personal information and user choices.">
+
+<meta name="keywords" content="Smart Paisa Guide privacy policy, privacy policy, cookies, Google AdSense, advertising, personal information">
+
+<meta name="author" content="Smart Paisa Guide">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://smartpaisaguide.in/pages/privacy-policy.html">
+
+<title>Privacy Policy | Smart Paisa Guide</title>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy | Smart Paisa Guide">
+<meta property="og:description" content="Learn how Smart Paisa Guide handles website usage information, cookies, analytics, advertising and user privacy.">
+<meta property="og:url" content="https://smartpaisaguide.in/pages/privacy-policy.html">
+<meta property="og:site_name" content="Smart Paisa Guide">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Privacy Policy | Smart Paisa Guide">
+<meta name="twitter:description" content="Learn how Smart Paisa Guide handles website usage information, cookies, analytics, advertising and user privacy.">
+
+<link rel="stylesheet" href="../assets/css/variables.css">
+<link rel="stylesheet" href="../assets/css/reset.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Privacy Policy",
+  "description": "Privacy Policy for Smart Paisa Guide.",
+  "url": "https://smartpaisaguide.in/pages/privacy-policy.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Smart Paisa Guide",
+    "url": "https://smartpaisaguide.in/"
+  }
+}
+</script>
+
+<style>
+.policy-hero {
+    padding: 75px 0 60px;
+    background: linear-gradient(
+        135deg,
+        #EFF6FF 0%,
+        #FFFFFF 55%,
+        #ECFDF5 100%
+    );
+}
+
+.policy-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.policy-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.policy-breadcrumb a {
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.policy-breadcrumb a:hover {
+    color: var(--primary);
+}
+
+.policy-breadcrumb span:last-child {
+    color: var(--text);
+}
+
+.policy-category {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.policy-hero h1 {
+    margin-bottom: 20px;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.policy-intro {
+    max-width: 760px;
+    margin-bottom: 20px;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.policy-updated {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.policy-section {
+    padding: 65px 0 90px;
+    background: #FFFFFF;
+}
+
+.policy-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 55px;
+    align-items: start;
+}
+
+.policy-content {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.policy-content h2 {
+    margin: 45px 0 18px;
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.policy-content h3 {
+    margin: 30px 0 12px;
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.policy-content p {
+    margin-bottom: 20px;
+}
+
+.policy-content ul,
+.policy-content ol {
+    margin: 0 0 25px;
+    padding-left: 25px;
+}
+
+.policy-content li {
+    margin-bottom: 10px;
+}
+
+.policy-content strong {
+    font-weight: 750;
+}
+
+.policy-note {
+    margin: 30px 0;
+    padding: 22px 24px;
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    background: #EFF6FF;
+}
+
+.policy-note strong {
+    display: block;
+    margin-bottom: 7px;
+}
+
+.policy-sidebar {
+    position: sticky;
+    top: 25px;
+}
+
+.policy-toc {
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: #FAFAFA;
+}
+
+.policy-toc-title {
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.policy-toc a {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.policy-toc a:hover {
+    color: var(--primary);
+}
+
+.policy-contact {
+    margin-top: 45px;
+    padding: 25px;
+    border-radius: 12px;
+    background: #F8FAFC;
+}
+
+.policy-contact a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.policy-contact a:hover {
+    text-decoration: underline;
+}
+
+@media(max-width:900px) {
+    .policy-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .policy-sidebar {
+        position: static;
+        order: -1;
+    }
+
+    .policy-toc {
+        display: none;
+    }
+}
+
+@media(max-width:600px) {
+    .policy-hero {
+        padding: 55px 0 45px;
+    }
+
+    .policy-content {
+        font-size: 15px;
+    }
+
+    .policy-content h2 {
+        font-size: 26px;
+    }
+}
+</style>
 
 </head>
 
-
 <body>
-
-
-<!-- =====================================================
-     HEADER
-====================================================== -->
 
 <header class="site-header">
 
-    <div class="container header-container">
+<div class="container header-container">
 
+<a href="../index.html" class="brand">
+<img
+    src="../assets/icons/smart-paisa-icon.png"
+    alt="Smart Paisa Guide"
+    class="brand-icon"
+>
 
-        <a href="../index.html"
-           class="brand">
+<span class="brand-text">
+<strong>Smart Paisa</strong>
+<small>Guide</small>
+</span>
+</a>
 
+<nav class="desktop-nav">
 
-            <span class="brand-icon">
+<a href="../index.html">Home</a>
+<a href="learn.html">Learn</a>
+<a href="calculators.html">Calculators</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
 
-                <img
-                    src="../assets/icons/smart-paisa-icon.png"
-                    alt="Smart Paisa Guide">
+</nav>
 
-            </span>
+<a href="learn.html" class="header-button">
+Start Learning
+</a>
 
+<button
+    class="mobile-menu-button"
+    aria-label="Open navigation menu"
+>
+<span></span>
+<span></span>
+<span></span>
+</button>
 
-            <span class="brand-text">
+</div>
 
-                <strong>
-                    Smart Paisa
-                </strong>
+<div class="mobile-nav">
 
-                <small>
-                    Guide
-                </small>
+<a href="../index.html">Home</a>
+<a href="learn.html">Learn</a>
+<a href="calculators.html">Calculators</a>
+<a href="blog.html">Blog</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
 
-            </span>
-
-        </a>
-
-
-        <nav class="desktop-nav">
-
-            <a href="../index.html">
-                Home
-            </a>
-
-            <a href="learn.html">
-                Learn
-            </a>
-
-            <a href="calculators.html">
-                Calculators
-            </a>
-
-            <a href="blog.html">
-                Blog
-            </a>
-
-            <a href="about.html">
-                About
-            </a>
-
-            <a href="contact.html">
-                Contact
-            </a>
-
-        </nav>
-
-
-        <a href="learn.html"
-           class="header-button">
-
-            Start Learning
-
-        </a>
-
-
-        <button class="mobile-menu-button"
-                aria-label="Open navigation menu">
-
-            <span></span>
-            <span></span>
-            <span></span>
-
-        </button>
-
-    </div>
-
-
-    <div class="mobile-nav">
-
-        <a href="../index.html">
-            Home
-        </a>
-
-        <a href="learn.html">
-            Learn
-        </a>
-
-        <a href="calculators.html">
-            Calculators
-        </a>
-
-        <a href="blog.html">
-            Blog
-        </a>
-
-        <a href="about.html">
-            About
-        </a>
-
-        <a href="contact.html">
-            Contact
-        </a>
-
-    </div>
+</div>
 
 </header>
 
 
+<main>
 
-<!-- =====================================================
-     PRIVACY HERO
-====================================================== -->
+<section class="policy-hero">
 
-<section class="legal-hero">
+<div class="container policy-container">
 
-    <div class="container legal-hero-container">
+<nav class="policy-breadcrumb" aria-label="Breadcrumb">
 
-        <span class="legal-label">
-            PRIVACY
-        </span>
+<a href="../index.html">Home</a>
 
-        <h1>
-            Privacy Policy
-        </h1>
+<span>›</span>
 
-        <p class="legal-intro">
+<span>Privacy Policy</span>
 
-            Your privacy matters to us. This Privacy Policy
-            explains how Smart Paisa Guide may collect, use
-            and protect information when you visit and use
-            our website.
+</nav>
 
-        </p>
+<span class="policy-category">
+PRIVACY
+</span>
 
-        <span class="legal-updated">
-            Last updated: August 2026
-        </span>
+<h1>
+Privacy Policy
+</h1>
 
-    </div>
+<p class="policy-intro">
+At Smart Paisa Guide, we respect your privacy and are committed to
+being transparent about how information may be collected and used
+when you visit our website.
+</p>
+
+<div class="policy-updated">
+Last updated: August 10, 2026
+</div>
+
+</div>
 
 </section>
 
 
+<section class="policy-section">
 
-<!-- =====================================================
-     PRIVACY CONTENT
-====================================================== -->
+<div class="container">
 
-<section class="legal-section">
+<div class="policy-layout">
 
-    <div class="container">
 
-        <div class="legal-layout">
+<article class="policy-content">
 
 
-            <!-- =================================================
-                 CONTENT
-            ================================================== -->
+<div class="policy-note">
 
-            <article class="legal-content">
+<strong>In simple words:</strong>
 
+Smart Paisa Guide is an educational personal finance website.
+We do not ask visitors to provide personal information simply to
+read our articles or use our publicly available resources.
+Some information may be collected automatically through normal
+website technologies such as cookies, analytics tools and,
+when enabled, advertising services.
 
-                <h2 id="introduction">
-                    Introduction
-                </h2>
+</div>
 
-                <p>
 
-                    Welcome to <strong>Smart Paisa Guide</strong>.
-                    We provide educational information about
-                    personal finance, investing, mutual funds,
-                    taxes, money management and financial
-                    concepts.
+<h2 id="introduction">
+1. Introduction
+</h2>
 
-                </p>
+<p>
+This Privacy Policy explains how Smart Paisa Guide
+("Smart Paisa Guide", "we", "us" or "our") handles information
+associated with visitors to
+<strong>smartpaisaguide.in</strong>.
+</p>
 
-                <p>
+<p>
+By using this website, you acknowledge that you have read and
+understood this Privacy Policy.
+</p>
 
-                    This Privacy Policy explains what types of
-                    information may be collected when you use
-                    our website and how that information may be
-                    used.
 
-                </p>
+<h2 id="information">
+2. Information We May Collect
+</h2>
 
+<p>
+Depending on how you use the website, information may be collected
+automatically or voluntarily.
+</p>
 
-                <div class="legal-note">
+<h3>
+Information collected automatically
+</h3>
 
-                    <strong>
-                        In simple words:
-                    </strong>
+<p>
+When you visit our website, certain technical information may be
+automatically processed by our website, hosting provider, analytics
+services or advertising partners. This may include information such
+as:
+</p>
 
-                    We aim to collect only information that is
-                    reasonably necessary to operate, improve
-                    and secure the website.
+<ul>
 
-                </div>
+<li>IP address or approximate location information.</li>
 
+<li>Browser type and version.</li>
 
+<li>Device type and operating system.</li>
 
-                <h2 id="information">
-                    Information We May Collect
-                </h2>
+<li>Pages visited and referring pages.</li>
 
-                <p>
-                    Depending on how you interact with the
-                    website, information may include:
-                </p>
+<li>Date and time of visits.</li>
 
-                <ul>
+<li>Approximate usage and interaction information.</li>
 
-                    <li>
-                        Information you voluntarily provide
-                        when contacting us.
-                    </li>
+<li>Cookies and similar technologies.</li>
 
-                    <li>
-                        Technical information such as browser
-                        type, device type and operating system.
-                    </li>
+</ul>
 
-                    <li>
-                        Approximate geographic information
-                        derived from technical data.
-                    </li>
+<p>
+The exact information collected depends on the services enabled on
+the website and your browser or device settings.
+</p>
 
-                    <li>
-                        Pages visited and general website
-                        usage information.
-                    </li>
 
-                    <li>
-                        Referring website information.
-                    </li>
+<h3>
+Information you voluntarily provide
+</h3>
 
-                </ul>
+<p>
+If you contact us through an available contact method, we may
+receive information that you voluntarily provide, such as your name,
+email address and the contents of your message.
+</p>
 
+<p>
+We use such information for the purpose for which it was provided,
+such as responding to inquiries or providing support.
+</p>
 
 
-                <h2 id="cookies">
-                    Cookies and Similar Technologies
-                </h2>
+<h2 id="cookies">
+3. Cookies and Similar Technologies
+</h2>
+
+<p>
+Smart Paisa Guide may use cookies and similar technologies to support
+website functionality, understand website usage, improve the user
+experience and, when applicable, support advertising services.
+</p>
+
+<p>
+Cookies are small files or pieces of information that may be stored
+on your browser or device when you visit a website.
+</p>
+
+<p>
+You can control or delete cookies through your browser settings.
+Disabling certain cookies may affect the functionality of some
+website features.
+</p>
+
+
+<h2 id="analytics">
+4. Analytics and Website Performance
+</h2>
+
+<p>
+We may use analytics or similar technologies to understand how
+visitors use our website, including information such as page views,
+traffic sources, device information and general interaction with
+the website.
+</p>
+
+<p>
+Analytics information may be used to understand website performance,
+identify technical problems and improve our content and services.
+</p>
+
+
+<h2 id="adsense">
+5. Google AdSense and Advertising
+</h2>
+
+<p>
+Smart Paisa Guide may use Google AdSense or other third-party
+advertising services to display advertisements on the website.
+</p>
+
+<p>
+Third-party vendors, including Google, may use cookies or similar
+technologies to serve advertisements based on a user's previous
+visits to this website or other websites.
+</p>
+
+<p>
+Google's use of advertising cookies enables Google and its partners
+to serve advertisements to users based on their visits to this
+website and/or other websites on the Internet.
+</p>
+
+<p>
+Advertising technologies may process information such as browser
+information, device information, IP address, approximate location,
+advertising interactions and information associated with cookies or
+similar identifiers, subject to applicable settings, policies and
+laws.
+</p>
+
+<p>
+The availability and type of advertising shown to a visitor may
+depend on factors including the visitor's location, browser settings,
+advertising preferences and whether personalized advertising is
+available.
+</p>
+
+
+<h3>
+Personalized Advertising
+</h3>
+
+<p>
+Where permitted and enabled, Google and its advertising partners may
+use information associated with cookies or similar technologies to
+provide personalized advertising based on a user's interests,
+interactions or previous visits.
+</p>
+
+<p>
+Users can manage or opt out of Google's personalized advertising by
+visiting Google's Ads Settings:
+</p>
+
+<p>
+<a
+href="https://adssettings.google.com/"
+target="_blank"
+rel="noopener noreferrer"
+>
+Google Ads Settings
+</a>
+</p>
 
-                <p>
+<p>
+Users may also learn more about choices regarding some third-party
+online advertising through:
+</p>
 
-                    Smart Paisa Guide may use cookies or similar
-                    technologies to help the website function
-                    correctly, understand website usage and
-                    improve the visitor experience.
+<p>
+<a
+href="https://optout.aboutads.info/"
+target="_blank"
+rel="noopener noreferrer"
+>
+Your Online Choices / About Ads
+</a>
+</p>
+
+<p>
+Google also provides information about how it uses data when
+advertising services are used on publisher websites:
+</p>
+
+<p>
+<a
+href="https://policies.google.com/technologies/partner-sites"
+target="_blank"
+rel="noopener noreferrer"
+>
+How Google uses information from sites or apps that use our services
+</a>
+</p>
+
+
+<h2 id="third-party">
+6. Third-Party Vendors and Services
+</h2>
+
+<p>
+We may use third-party services to operate, analyze, improve or
+monetize the website.
+</p>
+
+<p>
+Depending on the services enabled on the website, third parties may
+include:
+</p>
+
+<ul>
+
+<li>Google and Google advertising services.</li>
+
+<li>Website analytics providers.</li>
+
+<li>Website hosting and infrastructure providers.</li>
+
+<li>Other technology or service providers required to operate the website.</li>
+
+</ul>
+
+<p>
+These third parties may process information according to their own
+privacy policies and applicable laws.
+</p>
 
-                </p>
+
+<h2 id="data-use">
+7. How Information May Be Used
+</h2>
+
+<p>
+Information associated with website visitors may be used for purposes
+such as:
+</p>
+
+<ul>
+
+<li>Operating and maintaining the website.</li>
+
+<li>Improving website content and usability.</li>
+
+<li>Understanding website traffic and performance.</li>
+
+<li>Responding to messages and inquiries.</li>
+
+<li>Detecting technical problems, abuse or security issues.</li>
+
+<li>Providing relevant advertising where applicable.</li>
+
+<li>Measuring advertising and website performance.</li>
+
+<li>Complying with applicable legal obligations.</li>
+
+</ul>
+
+
+<h2 id="sharing">
+8. Information Sharing
+</h2>
+
+<p>
+We do not sell visitors' personal information as a standalone
+business activity.
+</p>
+
+<p>
+Information may be processed or shared with service providers when
+necessary to operate the website, provide analytics, display
+advertising, maintain security, respond to requests or comply with
+legal obligations.
+</p>
+
+<p>
+Third-party advertising and analytics providers may independently
+process information according to their own policies and the settings
+available for their services.
+</p>
+
+
+<h2 id="security">
+9. Data Security
+</h2>
+
+<p>
+We take reasonable measures intended to protect information
+associated with the operation of the website.
+</p>
+
+<p>
+However, no internet transmission or electronic storage system can
+be guaranteed to be completely secure. Therefore, we cannot
+guarantee absolute security of information transmitted through the
+internet.
+</p>
+
+
+<h2 id="retention">
+10. Data Retention
+</h2>
+
+<p>
+Information may be retained for as long as reasonably necessary for
+the purpose for which it was collected, to maintain business and
+technical records, to resolve disputes, to enforce agreements or to
+comply with applicable legal requirements.
+</p>
+
+
+<h2 id="children">
+11. Children's Privacy
+</h2>
+
+<p>
+Smart Paisa Guide is intended for a general audience and is not
+specifically directed toward children.
+</p>
+
+<p>
+We do not knowingly request personal information from children for
+the purpose of providing personalized services.
+</p>
+
+
+<h2 id="international">
+12. International Privacy and Consent
+</h2>
 
-                <p>
+<p>
+Visitors may access Smart Paisa Guide from different countries and
+regions that have different privacy and data protection requirements.
+</p>
 
-                    Cookies are small files stored on your device
-                    by websites. They may help remember certain
-                    preferences or provide information about how
-                    visitors interact with a website.
+<p>
+Where applicable, privacy choices, cookie controls and consent
+mechanisms may be provided to users based on their location and the
+requirements of applicable law.
+</p>
 
-                </p>
+<p>
+For users in regions where consent is required for certain
+advertising cookies, personalized advertising or processing of
+personal data, applicable consent mechanisms may be used before the
+relevant technologies are enabled.
+</p>
 
 
-                <div class="legal-important">
+<h2 id="choices">
+13. Your Privacy Choices
+</h2>
 
-                    <strong>
-                        Advertising and analytics
-                    </strong>
+<p>
+Depending on your location and applicable law, you may have rights
+or choices concerning personal information and cookies.
+</p>
 
-                    <p style="margin: 8px 0 0;">
+<p>
+You can also control certain technologies through your browser
+settings and manage Google's advertising personalization through
+Google's Ads Settings.
+</p>
 
-                        If advertising or analytics services are
-                        added to Smart Paisa Guide in the future,
-                        those services may use cookies or similar
-                        technologies according to their own
-                        policies.
+<p>
+If you have submitted information directly to us, you may contact us
+to ask about the information associated with your communication,
+subject to applicable legal requirements.
+</p>
 
-                    </p>
 
-                </div>
+<h2 id="external-links">
+14. External Links
+</h2>
 
+<p>
+Our website may contain links to external websites, services,
+calculators, resources or other third-party properties.
+</p>
 
+<p>
+We are not responsible for the privacy practices, security or content
+of external websites. We encourage users to review the privacy
+policies of third-party websites before providing information to them.
+</p>
 
-                <h2 id="how-we-use">
-                    How We May Use Information
-                </h2>
 
-                <p>
-                    Information may be used for purposes such as:
-                </p>
+<h2 id="changes">
+15. Changes to This Privacy Policy
+</h2>
 
-                <ul>
+<p>
+We may update this Privacy Policy from time to time to reflect
+changes to our website, services, advertising technologies,
+applicable laws or privacy practices.
+</p>
 
-                    <li>
-                        Operating and maintaining the website.
-                    </li>
+<p>
+The updated version will be published on this page with a revised
+"Last updated" date.
+</p>
 
-                    <li>
-                        Improving website content and usability.
-                    </li>
 
-                    <li>
-                        Responding to questions or messages.
-                    </li>
+<h2 id="contact">
+16. Contact Us
+</h2>
 
-                    <li>
-                        Understanding general website traffic
-                        and usage.
-                    </li>
+<div class="policy-contact">
 
-                    <li>
-                        Detecting security issues, abuse or
-                        fraudulent activity.
-                    </li>
+<p>
+If you have questions about this Privacy Policy or the privacy
+practices of Smart Paisa Guide, please contact us through our
+<a href="contact.html">Contact page</a>.
+</p>
 
-                    <li>
-                        Complying with applicable legal
-                        requirements.
-                    </li>
+<p>
+Website:
+<a href="https://smartpaisaguide.in/">
+smartpaisaguide.in
+</a>
+</p>
 
-                </ul>
+</div>
 
 
+</article>
 
-                <h2 id="third-party">
-                    Third-Party Services
-                </h2>
 
-                <p>
+<aside class="policy-sidebar">
 
-                    Smart Paisa Guide may use third-party
-                    services for website hosting, analytics,
-                    advertising, security, email communication
-                    or other website functions.
+<div class="policy-toc">
 
-                </p>
+<div class="policy-toc-title">
+On this page
+</div>
 
-                <p>
+<a href="#introduction">Introduction</a>
 
-                    These third-party providers may process
-                    certain information according to their own
-                    privacy policies and terms.
+<a href="#information">Information We May Collect</a>
 
-                </p>
+<a href="#cookies">Cookies</a>
 
-                <p>
+<a href="#analytics">Analytics</a>
 
-                    We do not control the privacy practices of
-                    third-party services and recommend reviewing
-                    their respective policies where appropriate.
+<a href="#adsense">Google AdSense</a>
 
-                </p>
+<a href="#third-party">Third-Party Services</a>
 
+<a href="#data-use">How Information May Be Used</a>
 
+<a href="#sharing">Information Sharing</a>
 
-                <h2 id="advertising">
-                    Advertising
-                </h2>
+<a href="#security">Data Security</a>
 
-                <p>
+<a href="#retention">Data Retention</a>
 
-                    Smart Paisa Guide may display advertisements
-                    in the future to support the operation and
-                    development of the website.
+<a href="#children">Children's Privacy</a>
 
-                </p>
+<a href="#international">International Privacy</a>
 
-                <p>
+<a href="#choices">Privacy Choices</a>
 
-                    Advertising partners may use cookies or
-                    similar technologies to provide relevant
-                    advertisements and measure advertising
-                    performance.
+<a href="#external-links">External Links</a>
 
-                </p>
+<a href="#changes">Changes</a>
 
+<a href="#contact">Contact</a>
 
+</div>
 
-                <h2 id="external-links">
-                    External Links
-                </h2>
+</aside>
 
-                <p>
 
-                    Our website may contain links to external
-                    websites, platforms or services.
+</div>
 
-                </p>
-
-                <p>
-
-                    Once you leave Smart Paisa Guide and visit
-                    another website, that website's privacy
-                    policy and terms will apply.
-
-                </p>
-
-
-
-                <h2 id="data-security">
-                    Data Security
-                </h2>
-
-                <p>
-
-                    We take reasonable measures to help protect
-                    information associated with the website.
-
-                </p>
-
-                <p>
-
-                    However, no method of transmitting or storing
-                    information online can be guaranteed to be
-                    completely secure.
-
-                </p>
-
-
-
-                <h2 id="children">
-                    Children's Privacy
-                </h2>
-
-                <p>
-
-                    Smart Paisa Guide is intended for a general
-                    audience and is not specifically directed
-                    toward children.
-
-                </p>
-
-                <p>
-
-                    We do not knowingly request personal
-                    information from children for purposes that
-                    are not appropriate.
-
-                </p>
-
-
-
-                <h2 id="your-choices">
-                    Your Choices
-                </h2>
-
-                <p>
-
-                    Depending on your browser and device,
-                    you may be able to control cookies,
-                    notifications and certain tracking
-                    technologies through your browser settings.
-
-                </p>
-
-                <p>
-
-                    You may also choose not to provide optional
-                    information when contacting us.
-
-                </p>
-
-
-
-                <h2 id="changes">
-                    Changes to This Privacy Policy
-                </h2>
-
-                <p>
-
-                    We may update this Privacy Policy from time
-                    to time as the website, services or legal
-                    requirements change.
-
-                </p>
-
-                <p>
-
-                    Any updated version will be posted on this
-                    page with a revised "Last updated" date.
-
-                </p>
-
-
-
-                <h2 id="contact">
-                    Contact Us
-                </h2>
-
-                <p>
-
-                    If you have questions about this Privacy
-                    Policy or how Smart Paisa Guide handles
-                    information, you can contact us.
-
-                </p>
-
-
-                <div class="privacy-contact">
-
-                    <h3>
-                        Have a privacy question?
-                    </h3>
-
-                    <p>
-                        Send us a message and we will review
-                        your question.
-                    </p>
-
-                    <a href="contact.html">
-                        Contact Smart Paisa Guide →
-                    </a>
-
-                </div>
-
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 SIDEBAR
-            ================================================== -->
-
-            <aside class="legal-sidebar">
-
-                <div class="legal-toc">
-
-                    <div class="legal-toc-title">
-                        Privacy Policy
-                    </div>
-
-                    <a href="#introduction">
-                        Introduction
-                    </a>
-
-                    <a href="#information">
-                        Information We May Collect
-                    </a>
-
-                    <a href="#cookies">
-                        Cookies
-                    </a>
-
-                    <a href="#how-we-use">
-                        How We Use Information
-                    </a>
-
-                    <a href="#third-party">
-                        Third-Party Services
-                    </a>
-
-                    <a href="#advertising">
-                        Advertising
-                    </a>
-
-                    <a href="#external-links">
-                        External Links
-                    </a>
-
-                    <a href="#data-security">
-                        Data Security
-                    </a>
-
-                    <a href="#children">
-                        Children's Privacy
-                    </a>
-
-                    <a href="#your-choices">
-                        Your Choices
-                    </a>
-
-                    <a href="#changes">
-                        Policy Changes
-                    </a>
-
-                    <a href="#contact">
-                        Contact Us
-                    </a>
-
-                </div>
-
-            </aside>
-
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
+</main>
 
-
-<!-- =====================================================
-     FOOTER
-====================================================== -->
 
 <footer class="site-footer">
-    <div class="container">
 
-        <div class="footer-main">
+<div class="container">
 
-            <div class="footer-brand">
-                <a href="../index.html" class="brand">
-                    <img src="../assets/icons/smart-paisa-icon.png"
-                         alt="Smart Paisa Guide"
-                         class="brand-icon">
-                    <span class="brand-text">
-                        <strong>Smart Paisa</strong>
-                        <small>Guide</small>
-                    </span>
-                </a>
+<div class="footer-main">
 
-                <p>Learn Smart. Invest Better. Grow Wealth.</p>
-            </div>
+<div class="footer-brand">
 
-            <div class="footer-column">
-                <h4>Learn</h4>
-                
-                <a href="../pages/articles/stock-market-beginners-guide.html">
-                    Stock Market
-                </a>
+<a href="../index.html" class="brand">
 
-                <a href="../pages/learn.html">
-                    Mutual Funds
-                </a>
+<img
+src="../assets/icons/smart-paisa-icon.png"
+alt="Smart Paisa Guide"
+class="brand-icon"
+>
 
-                <a href="../pages/learn.html">
-                    Personal Finance
-                </a>
+<span class="brand-text">
 
-                <a href="../pages/learn.html">
-                    Income Tax
-                </a>
-            </div>
+<strong>Smart Paisa</strong>
+<small>Guide</small>
 
-            <div class="footer-column">
-                <h4>Tools</h4>
-                <a href="../pages/calculators/sip-calculator.html">
-                SIP Calculator
-            </a>
+</span>
 
-            <a href="../pages/calculators/emi-calculator.html">
-                EMI Calculator
-            </a>
+</a>
 
-            <a href="../pages/calculators/fd-calculator.html">
-                FD Calculator
-            </a>
+<p>
+Learn Smart. Invest Better. Grow Wealth.
+</p>
 
-            <a href="../pages/calculators/income-tax-calculator.html">
-                Tax Calculator
-            </a>
-            </div>
+</div>
 
-            <div class="footer-column">
-                <h4>Company</h4>
-               <a href="../pages/about.html">
-                About Us
-            </a>
 
-            <a href="../pages/contact.html">
-                Contact
-            </a>
+<div class="footer-column">
 
-            <a href="../pages/privacy-policy.html">
-                Privacy Policy
-            </a>
+<h4>Learn</h4>
 
-            <a href="../pages/disclaimer.html">
-                Disclaimer
-            </a>
+<a href="articles/stock-market-beginners-guide.html">
+Stock Market
+</a>
 
-            <a href="../pages/terms-and-conditions.html">
-                Terms & Conditions
-            </a>
-            </div>
+<a href="learn.html">
+Mutual Funds
+</a>
 
-        </div>
+<a href="learn.html">
+Personal Finance
+</a>
 
-        <div class="footer-bottom">
-            <span>© 2026 Smart Paisa Guide. All rights reserved.</span>
-            <span>Made for smarter financial decisions.</span>
-        </div>
+<a href="learn.html">
+Income Tax
+</a>
 
-    </div>
+</div>
+
+
+<div class="footer-column">
+
+<h4>Tools</h4>
+
+<a href="calculators/sip-calculator.html">
+SIP Calculator
+</a>
+
+<a href="calculators/emi-calculator.html">
+EMI Calculator
+</a>
+
+<a href="calculators/fd-calculator.html">
+FD Calculator
+</a>
+
+<a href="calculators/income-tax-calculator.html">
+Tax Calculator
+</a>
+
+</div>
+
+
+<div class="footer-column">
+
+<h4>Company</h4>
+
+<a href="about.html">
+About Us
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+<a href="privacy-policy.html">
+Privacy Policy
+</a>
+
+<a href="disclaimer.html">
+Disclaimer
+</a>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+<span>
+© <span id="current-year"></span>
+Smart Paisa Guide. All rights reserved.
+</span>
+
+<span>
+Made for smarter financial decisions.
+</span>
+
+</div>
+
+</div>
+
 </footer>
+
 
 <script src="../assets/js/main.js"></script>
 
-</body>
+<script>
+document.getElementById("current-year").textContent =
+new Date().getFullYear();
+</script>
 
+</body>
 </html>
